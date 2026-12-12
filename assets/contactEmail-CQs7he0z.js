@@ -1,0 +1,1 @@
+import{n as e}from"./storageKey-DXxRFeH8.js";var t=e.contactEmail;export{t};
