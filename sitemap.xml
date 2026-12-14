@@ -21,6 +21,10 @@
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
+    <loc>https://learntime.net/blog/architecture/hexagonal-architecture-explained/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://learntime.net/blog/architecture/how-to-approach-a-system-design-interview/</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
@@ -33,6 +37,14 @@
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
+    <loc>https://learntime.net/blog/architecture/layered-architecture-explained/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/architecture/layered-vs-hexagonal-vs-vertical-slice/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://learntime.net/blog/architecture/load-balancers-explained/</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
@@ -43,6 +55,10 @@
   <url>
     <loc>https://learntime.net/blog/architecture/monolith-vs-microservices/</loc>
     <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/architecture/vertical-slice-architecture-explained/</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/architecture/vertical-vs-horizontal-scaling/</loc>
