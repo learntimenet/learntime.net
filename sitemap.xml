@@ -578,11 +578,15 @@
   </url>
   <url>
     <loc>https://learntime.net/exams/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/exams/aws-cloud-practitioner/</loc>
     <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/exams/aws-developer-associate/</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/exams/azure-fundamentals/</loc>
