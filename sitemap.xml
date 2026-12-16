@@ -590,7 +590,7 @@
   </url>
   <url>
     <loc>https://learntime.net/daily/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/exams/</loc>
@@ -1002,7 +1002,7 @@
   </url>
   <url>
     <loc>https://learntime.net/products/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/bulk-files-creator-extension/</loc>
@@ -1030,7 +1030,7 @@
   </url>
   <url>
     <loc>https://learntime.net/products/developer-quiz-book-ebook/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/interview-playbook-ebook/</loc>
@@ -1074,7 +1074,7 @@
   </url>
   <url>
     <loc>https://learntime.net/quiz/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/angular/</loc>
@@ -1131,6 +1131,10 @@
   <url>
     <loc>https://learntime.net/quiz/nodejs/</loc>
     <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/quiz/postgresql/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/python/</loc>
