@@ -1186,7 +1186,7 @@
   </url>
   <url>
     <loc>https://learntime.net/tools/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/tools/age-calculator/</loc>
@@ -1303,6 +1303,10 @@
   <url>
     <loc>https://learntime.net/tools/dice-roller/</loc>
     <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/tools/docker-run-to-compose/</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/tools/extension-screenshot-maker/</loc>
