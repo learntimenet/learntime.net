@@ -1,1 +1,0 @@
-import{n as e}from"./cn-D8DQR1tP.js";var t=e(),n=({className:e})=>(0,t.jsx)(`svg`,{className:e??`size-[1.15em]`,viewBox:`0 0 24 24`,fill:`none`,stroke:`currentColor`,strokeWidth:2.2,strokeLinecap:`round`,strokeLinejoin:`round`,"aria-hidden":`true`,children:(0,t.jsx)(`path`,{d:`m5 12.5 4.5 4.5L19 7.5`})});export{n as t};
