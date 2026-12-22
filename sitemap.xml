@@ -898,39 +898,39 @@
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/aws-developer-associate/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/docker/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/java/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/javascript/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/python/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/react/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/sql/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/system-design/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/</loc>
@@ -1018,7 +1018,7 @@
   </url>
   <url>
     <loc>https://learntime.net/playgrounds/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/playgrounds/css-layout/</loc>
@@ -1027,6 +1027,10 @@
   <url>
     <loc>https://learntime.net/playgrounds/git/</loc>
     <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/playgrounds/python/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/playgrounds/sql/</loc>
@@ -1214,7 +1218,7 @@
   </url>
   <url>
     <loc>https://learntime.net/sitemap/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/tools/</loc>
