@@ -1,1 +1,0 @@
-import{k as e}from"./LoaderHider-BPSPjHRR.js";function t(t){let n=e()===`en`?`en-US`:e();return new Intl.DateTimeFormat(n,{dateStyle:`long`,timeZone:`UTC`}).format(new Date(t))}export{t};
