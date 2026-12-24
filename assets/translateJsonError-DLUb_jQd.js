@@ -1,0 +1,1 @@
+import{n as e,r as t,t as n}from"./translateTemplate-DRC0LWPh.js";function r(r){if(t()===`en`)return r;let i=/^Unexpected token '(.+?)'/su.exec(r)?.[1];if(i)return n(`Unexpected token '{token}'`,{token:i});let a=r.replace(/(?: in JSON)? at position \d+.*$/su,``),o=e(a);return o===a?r:o}export{r as t};

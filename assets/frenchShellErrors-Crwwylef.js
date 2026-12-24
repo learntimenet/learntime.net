@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-QTnfLwEv.js";var t=e({frenchShellErrors:()=>n}),n={"A single quote isn't closed.":`Un guillemet simple n'est pas fermé.`,"A $'…' quote isn't closed.":`Un texte $'…' n'est pas fermé.`,"A double quote isn't closed.":`Un guillemet double n'est pas fermé.`};export{t as n,n as t};

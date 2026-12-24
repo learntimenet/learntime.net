@@ -1,0 +1,1 @@
+import{r as e}from"./translateTemplate-DRC0LWPh.js";var t=[[`year`,365*24*3600],[`month`,720*3600],[`day`,24*3600],[`hour`,3600],[`minute`,60],[`second`,1]];function n(n,r){let i=Math.round((n.getTime()-r.getTime())/1e3),[a,o]=t.find(([,e])=>Math.abs(i)>=e)??t.at(-1);return new Intl.RelativeTimeFormat(e(),{numeric:`auto`}).format(Math.trunc(i/o),a)}export{n as t};

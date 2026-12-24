@@ -1,0 +1,1 @@
+import{n as e,r as t,t as n}from"./translateTemplate-DRC0LWPh.js";function r(r){return r<1024?n(`{size} B`,{size:r}):r<1024*1024?`${Math.round(r/1024)} ${e(`KB`)}`:`${(r/1024/1024).toLocaleString(t(),{minimumFractionDigits:1,maximumFractionDigits:1,useGrouping:!1})} ${e(`MB`)}`}export{r as t};

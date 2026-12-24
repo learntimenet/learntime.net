@@ -1,0 +1,1 @@
+import{A as e,t}from"./LoaderHider-Cq4OcXa0.js";import{n,r}from"./cn-D8DQR1tP.js";import{t as i}from"./DecisionWheelPage-Bg600AFY.js";var a=r(),o=e(),s=n();(0,o.createRoot)(document.getElementById(`root`)).render((0,s.jsx)(a.StrictMode,{children:(0,s.jsx)(t,{children:(0,s.jsx)(i,{})})}));

@@ -1,0 +1,1 @@
+var e=e=>e.normalize(`NFD`).replaceAll(`œ`,`oe`).replaceAll(`Œ`,`OE`).replace(/[^a-z]/gi,``);export{e as t};
