@@ -1,1 +1,0 @@
-import{r as e}from"./translateTemplate-DRC0LWPh.js";function t(t){return t.toLocaleString(e())}export{t};

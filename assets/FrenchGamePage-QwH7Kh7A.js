@@ -1,1 +1,0 @@
-import{n as e}from"./cn-D8DQR1tP.js";import{r as t}from"./gameCardClassName-CA_VSoAi.js";import{t as n}from"./addPageText-DCHxeM-i.js";import{t as r}from"./frenchGamePages-CPZuLCB6.js";import{t as i}from"./frenchGameText-CS9cLScp.js";var a=e();n(`fr`,i);function o({children:e}){return(0,a.jsx)(t,{value:r,children:e})}export{o as t};

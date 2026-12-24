@@ -1,1 +1,0 @@
-import{i as e}from"./translateTemplate-DRC0LWPh.js";function t(t,n){e[t]={...e[t],...n}}export{t};

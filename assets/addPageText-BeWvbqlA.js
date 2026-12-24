@@ -1,0 +1,1 @@
+import{i as e}from"./translateTemplate-C-GyklU9.js";function t(t,n){e[t]={...e[t],...n}}export{t};

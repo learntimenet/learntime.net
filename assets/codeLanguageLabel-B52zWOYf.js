@@ -1,1 +1,0 @@
-import{t as e}from"./translateTemplate-DRC0LWPh.js";function t(){return e(`Language{context}`,{context:``})}export{t};

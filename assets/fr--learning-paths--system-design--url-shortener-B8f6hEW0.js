@@ -1,0 +1,123 @@
+import{A as e,t}from"./LoaderHider-ByTSWFW2.js";import{n,r}from"./cn-D8DQR1tP.js";import{t as i}from"./LearningPathPage-DzgPM31y.js";var a=r(),o=e(),s=n();(0,o.createRoot)(document.getElementById(`root`)).render((0,s.jsx)(a.StrictMode,{children:(0,s.jsx)(t,{children:(0,s.jsx)(i,{path:{slug:`system-design`,name:`la conception de systèmes`,description:`Un parcours pas à pas pour apprendre la conception de systèmes (system design)\xA0: le trajet des requêtes, la montée en charge, les bases de données, le cache et les files de messages, la cohérence, puis des problèmes de conception classiques et la préparation aux entretiens.`,keywords:`apprendre le system design, conception de systèmes, roadmap system design, parcours system design, préparation entretien system design, comment apprendre le system design, systèmes distribués pour débutants, architecture backend`,level:`Intermediate`,prerequisites:`savoir créer une petite application web avec une base de données.`,accentClassName:`bg-emerald-500`,stages:[{title:`Les fondations`,description:`Toute conception part de la requête d'un utilisateur et de quelques chiffres. Connaissez chaque étape, et ce qui est rapide ou lent.`,steps:[{id:`what-happens-when-you-type-a-url`,href:`/blog/web/what-happens-when-you-type-a-url/`,url:`/fr/learning-paths/system-design/what-happens-when-you-type-a-url/`,note:`DNS, TCP, TLS et HTTP\xA0: tout le trajet d'une requête, la base de toute conception.`,minutes:20,title:`Que se passe-t-il quand vous tapez une URL et appuyez sur Entrée`,kind:`Article`},{id:`latency-numbers-every-engineer-should-know`,href:`/blog/architecture/latency-numbers-every-engineer-should-know/`,url:`/fr/learning-paths/system-design/latency-numbers-every-engineer-should-know/`,note:`Les vitesses de la mémoire, du disque et du réseau, et comment estimer une charge en quelques calculs rapides.`,minutes:30,title:`Latence, débit et les chiffres que tout développeur devrait connaître`,kind:`Article`},{id:`vertical-vs-horizontal-scaling`,href:`/blog/architecture/vertical-vs-horizontal-scaling/`,url:`/fr/learning-paths/system-design/vertical-vs-horizontal-scaling/`,note:`Des machines plus grosses ou plus de machines, et pourquoi les serveurs ne devraient garder aucun état.`,minutes:30,title:`La montée en charge expliquée\xA0: verticale ou horizontale, et serveurs sans état`,kind:`Article`},{id:`rest-api-design-best-practices`,href:`/blog/web/rest-api-design-best-practices/`,url:`/fr/learning-paths/system-design/rest-api-design-best-practices/`,note:`L'API est le contrat de votre système\xA0: les URL, les codes de statut, les erreurs et la pagination.`,minutes:20,title:`10 règles pour concevoir une API REST qui vieillit bien`,kind:`Article`}]},{title:`Les données`,description:`La plupart des systèmes sont lents ou faux à cause de leurs données. Apprenez à les stocker, à les retrouver vite et à les répartir sur plusieurs machines.`,steps:[{id:`sql-vs-nosql`,href:`/blog/databases/sql-vs-nosql/`,url:`/fr/learning-paths/system-design/sql-vs-nosql/`,note:`Les bases relationnelles, orientées documents, clé-valeur et orientées colonnes, et les points forts de chacune.`,minutes:30,title:`SQL ou NoSQL\xA0: comment choisir sa base de données`,kind:`Article`},{id:`database-indexes-explained`,href:`/blog/databases/database-indexes-explained/`,url:`/fr/learning-paths/system-design/database-indexes-explained/`,note:`Comment un index remplace un parcours complet par une recherche rapide, et ce qu'il coûte à l'écriture.`,minutes:30,title:`Les index de base de données expliqués`,kind:`Article`},{id:`replication-and-sharding-explained`,href:`/blog/databases/replication-and-sharding-explained/`,url:`/fr/learning-paths/system-design/replication-and-sharding-explained/`,note:`Des copies pour la lecture et la sécurité, des partitions pour la taille, et les problèmes que les deux apportent.`,minutes:45,title:`La réplication et le sharding expliqués`,kind:`Article`},{id:`scale-database-vertically-or-horizontally`,href:`/blog/databases/scale-database-vertically-or-horizontally/`,url:`/fr/learning-paths/system-design/scale-database-vertically-or-horizontally/`,note:`Faites la synthèse\xA0: quand une machine plus grosse suffit, et quand il faut répartir la charge sur plusieurs.`,minutes:20,title:`Base de données\xA0: monter en charge verticalement ou horizontalement\xA0?`,kind:`Article`},{id:`databases-jpa-interview-questions`,href:`/interview/databases-jpa/`,url:`/fr/learning-paths/system-design/databases-jpa-interview-questions/`,note:`Les transactions, les niveaux d'isolation et les index, avec des réponses claires.`,minutes:45,title:`Questions d'entretien Bases de données et JPA`,kind:`Interview questions`}]},{title:`Les briques de base`,description:`Les load balancers, les caches, les files de messages et les limites de débit apparaissent dans presque toutes les conceptions. Apprenez ce que chacun résout et ce qu'il coûte.`,steps:[{id:`load-balancers-explained`,href:`/blog/architecture/load-balancers-explained/`,url:`/fr/learning-paths/system-design/load-balancers-explained/`,note:`Répartissez le trafic entre des serveurs\xA0: les algorithmes, les health checks, et la couche 4 face à la couche 7.`,minutes:30,title:`Le load balancer expliqué`,kind:`Article`},{id:`http-caching-explained`,href:`/blog/web/http-caching-explained/`,url:`/fr/learning-paths/system-design/http-caching-explained/`,note:`Le cache du navigateur et du CDN\xA0: la requête la moins chère est celle qui n'atteint jamais votre serveur.`,minutes:20,title:`Le cache HTTP expliqué avec Cache-Control et ETag`,kind:`Article`},{id:`caching-without-stale-data`,href:`/blog/system-design/caching-without-stale-data/`,url:`/fr/learning-paths/system-design/caching-without-stale-data/`,note:`Le cache-aside, l'invalidation, et comment empêcher un cache stampede (ruée) de mettre la base de données à genoux.`,minutes:30,title:`Ajouter un cache sans servir de données périmées`,kind:`Article`},{id:`message-queues-explained`,href:`/blog/architecture/message-queues-explained/`,url:`/fr/learning-paths/system-design/message-queues-explained/`,note:`Découplez les services et absorbez les rafales\xA0: les files, les topics, les groupes de consommateurs et les garanties de livraison.`,minutes:45,title:`Files de messages et event streaming expliqués`,kind:`Article`},{id:`rate-limiter`,href:`/blog/system-design/rate-limiter/`,url:`/fr/learning-paths/system-design/rate-limiter/`,note:`Les fenêtres fixes, les fenêtres glissantes et les token buckets, construits sur Redis.`,minutes:30,title:`Concevoir un rate limiter pour une API`,kind:`Article`}]},{title:`Cohérence et fiabilité`,description:`Avec beaucoup de machines, d'utilisateurs et de nouvelles tentatives, le plus dur est de rester correct quand quelque chose tombe en panne.`,steps:[{id:`cap-theorem-and-consistency-models`,href:`/blog/architecture/cap-theorem-and-consistency-models/`,url:`/fr/learning-paths/system-design/cap-theorem-and-consistency-models/`,note:`La cohérence forte face à la cohérence à terme, et le compromis que fait chaque système distribué.`,minutes:30,title:`Le théorème CAP et les modèles de cohérence, expliqués`,kind:`Article`},{id:`prevent-overselling`,href:`/blog/system-design/prevent-overselling/`,url:`/fr/learning-paths/system-design/prevent-overselling/`,note:`Des milliers d'acheteurs, une dernière place\xA0: les mises à jour atomiques, les verrous et les versions.`,minutes:30,title:`Ne vendre le dernier billet qu'une seule fois`,kind:`Article`},{id:`idempotent-order-api`,href:`/blog/system-design/idempotent-order-api/`,url:`/fr/learning-paths/system-design/idempotent-order-api/`,note:`Les nouvelles tentatives et les doubles clics\xA0: les clés d'idempotence et le pattern outbox.`,minutes:30,title:`Concevoir une API de commande qui enregistre et envoie l'e-mail une seule fois`,kind:`Article`}]},{title:`Les problèmes de conception classiques`,description:`Mettez tout en pratique sur les problèmes les plus posés en entretien. Essayez d'abord chacun sur papier, puis lisez la solution.`,steps:[{id:`url-shortener`,href:`/blog/system-design/url-shortener/`,url:`/fr/learning-paths/system-design/url-shortener/`,note:`Le premier problème classique\xA0: des codes uniques, un cache pour les liens populaires et des redirections rapides.`,minutes:40,title:`Concevoir un raccourcisseur d'URL`,kind:`Article`},{id:`notification-system`,href:`/blog/system-design/notification-system/`,url:`/fr/learning-paths/system-design/notification-system/`,note:`Une file par canal, des nouvelles tentatives sans doublons et des rafales de plusieurs millions de messages.`,minutes:40,title:`Concevoir un système de notifications`,kind:`Article`},{id:`news-feed`,href:`/blog/system-design/news-feed/`,url:`/fr/learning-paths/system-design/news-feed/`,note:`La diffusion (fan-out) à l'écriture ou à la lecture, et le problème des célébrités.`,minutes:40,title:`Concevoir un fil d'actualité`,kind:`Article`}]},{title:`Préparation aux entretiens`,description:`Dans un entretien de system design, le raisonnement compte plus que les boîtes du schéma. Entraînez-vous à expliquer vos choix à voix haute.`,steps:[{id:`how-to-approach-a-system-design-interview`,href:`/blog/architecture/how-to-approach-a-system-design-interview/`,url:`/fr/learning-paths/system-design/how-to-approach-a-system-design-interview/`,note:`Un plan réutilisable pour 45 minutes\xA0: les besoins, les estimations, la conception, les points à approfondir et les compromis.`,minutes:30,title:`Comment aborder un entretien de system design`,kind:`Article`},{id:`system-design-interview-questions`,href:`/interview/system-design/`,url:`/fr/learning-paths/system-design/system-design-interview-questions/`,note:`Les questions les plus posées, avec des réponses courtes et longues. Répondez à chacune à voix haute avant de lire.`,minutes:120,title:`Questions d'entretien System design`,kind:`Interview questions`}]}]},stepId:`url-shortener`,html:`<p>L&#39;une des questions d&#39;échauffement les plus fréquentes en entretien de system design :</p>
+<blockquote>
+<p>Concevez un service comme bit.ly. Les utilisateurs envoient une URL longue et en reçoivent une courte, comme <code>lt.io/aZ3k9Q</code>. Toute personne qui ouvre le lien court est redirigée vers l&#39;original. Prévoyez <strong>100 millions de nouveaux liens par mois</strong> et <strong>100 fois plus de clics que de nouveaux liens</strong>.</p>
+</blockquote>
+<h2 id="d-abord-les-chiffres">D&#39;abord les chiffres</h2>
+<ul>
+<li>100 millions de liens par mois, c&#39;est environ <strong>40 écritures par seconde</strong>.</li>
+<li>100 fois plus de lectures : environ <strong>4 000 redirections par seconde</strong>, davantage aux heures de pointe.</li>
+<li>À 500 octets par lien, un an de liens représente 100 M × 12 × 500 octets = <strong>600 Go</strong> : une seule base de données peut les contenir.</li>
+<li>Des codes en base62 (<code>a-z</code>, <code>A-Z</code>, <code>0-9</code>) de 7 caractères donnent 62⁷ ≈ <strong>3 500 milliards</strong> de codes possibles.</li>
+</ul>
+<p>C&#39;est donc un système dominé par les lectures, avec un stockage modeste. Les parties difficiles sont de générer des codes uniques et de servir vite les redirections.</p>
+<h2 id="la-version-naive">La version naïve</h2>
+<p>Calculez le hash de l&#39;URL longue et gardez les 7 premiers caractères :</p>
+<div data-code-panel><pre class="shiki shiki-themes github-light-default github-dark-default code-block" tabindex="0"><code><span class="line"><span style="color:#CF222E;--shiki-dark:#FF7B72">import</span><span style="color:#1F2328;--shiki-dark:#E6EDF3"> hashlib</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#CF222E;--shiki-dark:#FF7B72">def</span><span style="color:#8250DF;--shiki-dark:#D2A8FF"> short_code</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">(long_url):</span></span>
+<span class="line"><span style="color:#1F2328;--shiki-dark:#E6EDF3">    digest </span><span style="color:#CF222E;--shiki-dark:#FF7B72">=</span><span style="color:#1F2328;--shiki-dark:#E6EDF3"> hashlib.md5(long_url.encode()).hexdigest()</span></span>
+<span class="line"><span style="color:#CF222E;--shiki-dark:#FF7B72">    return</span><span style="color:#1F2328;--shiki-dark:#E6EDF3"> digest[:</span><span style="color:#0550AE;--shiki-dark:#79C0FF">7</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">]</span></span></code></pre><button type="button" data-copy-code><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.75" y="8.75" width="11.5" height="11.5" rx="2.5"/><path d="M15.25 8.75V6.25a2.5 2.5 0 0 0-2.5-2.5h-6.5a2.5 2.5 0 0 0-2.5 2.5v6.5a2.5 2.5 0 0 0 2.5 2.5h2.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span data-copy-tip>Copy</span></button></div><p>Elle échoue de deux façons :</p>
+<ul>
+<li><strong>Les collisions.</strong> Deux URL différentes peuvent avoir les mêmes 7 premiers caractères. Il faut interroger la base de données à chaque création, et choisir un autre code quand celui-ci est pris.</li>
+<li><strong>Même URL, même code.</strong> Deux utilisateurs qui raccourcissent le même lien reçoivent le même code : la date d&#39;expiration ou les statistiques de l&#39;un ont donc un effet sur l&#39;autre.</li>
+</ul>
+<h2 id="generer-des-codes-uniques">Générer des codes uniques</h2>
+<p>Donnez à chaque lien un nombre unique, puis encodez ce nombre en base62 :</p>
+<div data-code-panel><pre class="shiki shiki-themes github-light-default github-dark-default code-block" tabindex="0"><code><span class="line"><span style="color:#0550AE;--shiki-dark:#79C0FF">ALPHABET</span><span style="color:#CF222E;--shiki-dark:#FF7B72"> =</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#CF222E;--shiki-dark:#FF7B72">def</span><span style="color:#8250DF;--shiki-dark:#D2A8FF"> base62</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">(number):</span></span>
+<span class="line"><span style="color:#1F2328;--shiki-dark:#E6EDF3">    code </span><span style="color:#CF222E;--shiki-dark:#FF7B72">=</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> ""</span></span>
+<span class="line"><span style="color:#CF222E;--shiki-dark:#FF7B72">    while</span><span style="color:#1F2328;--shiki-dark:#E6EDF3"> number </span><span style="color:#CF222E;--shiki-dark:#FF7B72">></span><span style="color:#0550AE;--shiki-dark:#79C0FF"> 0</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">:</span></span>
+<span class="line"><span style="color:#1F2328;--shiki-dark:#E6EDF3">        number, rest </span><span style="color:#CF222E;--shiki-dark:#FF7B72">=</span><span style="color:#0550AE;--shiki-dark:#79C0FF"> divmod</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">(number, </span><span style="color:#0550AE;--shiki-dark:#79C0FF">62</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">)</span></span>
+<span class="line"><span style="color:#1F2328;--shiki-dark:#E6EDF3">        code </span><span style="color:#CF222E;--shiki-dark:#FF7B72">=</span><span style="color:#0550AE;--shiki-dark:#79C0FF"> ALPHABET</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">[rest] </span><span style="color:#CF222E;--shiki-dark:#FF7B72">+</span><span style="color:#1F2328;--shiki-dark:#E6EDF3"> code</span></span>
+<span class="line"><span style="color:#CF222E;--shiki-dark:#FF7B72">    return</span><span style="color:#1F2328;--shiki-dark:#E6EDF3"> code </span><span style="color:#CF222E;--shiki-dark:#FF7B72">or</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> "0"</span></span></code></pre><button type="button" data-copy-code><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.75" y="8.75" width="11.5" height="11.5" rx="2.5"/><path d="M15.25 8.75V6.25a2.5 2.5 0 0 0-2.5-2.5h-6.5a2.5 2.5 0 0 0-2.5 2.5v6.5a2.5 2.5 0 0 0 2.5 2.5h2.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span data-copy-tip>Copy</span></button></div><p>Un nombre unique ne peut pas provoquer de collision, donc aucune vérification n&#39;est nécessaire. D&#39;où viennent les nombres ?</p>
+<ul>
+<li><strong>Une séquence de base de données.</strong> C&#39;est simple, mais un compteur unique est un goulot d&#39;étranglement et un point de défaillance unique.</li>
+<li><strong>Des plages.</strong> Un petit service de coordination donne à chaque serveur d&#39;application un bloc, comme de 1 à 1 000 000. Le serveur utilise son bloc depuis la mémoire, puis demande le suivant. Perdre un serveur ne gaspille que le reste de son bloc.</li>
+<li><strong>Des identifiants de type Snowflake.</strong> Chaque serveur construit des identifiants de 64 bits à partir d&#39;un horodatage, de son numéro de worker et d&#39;un compteur, sans aucune coordination.</li>
+</ul>
+<p>Les codes qui se suivent sont faciles à deviner : quelqu&#39;un peut parcourir <code>aZ3k9Q</code>, <code>aZ3k9R</code>… et trouver des liens privés. Si c&#39;est important, mélangez les bits du nombre avec une fonction réversible avant de l&#39;encoder, ou ajoutez quelques caractères aléatoires.</p>
+<h2 id="la-conception">La conception</h2>
+<div data-code-panel><pre class="shiki shiki-themes github-light-default github-dark-default code-block" tabindex="0"><code><span class="line"><span>Client → Load balancer → Service de liens → Cache (Redis) → Base de données</span></span>
+<span class="line"><span>                                ↓</span></span>
+<span class="line"><span>                       Service de plages d'ID</span></span></code></pre><button type="button" data-copy-code><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.75" y="8.75" width="11.5" height="11.5" rx="2.5"/><path d="M15.25 8.75V6.25a2.5 2.5 0 0 0-2.5-2.5h-6.5a2.5 2.5 0 0 0-2.5 2.5v6.5a2.5 2.5 0 0 0 2.5 2.5h2.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span data-copy-tip>Copy</span></button></div><p><strong>Créer un lien :</strong> le service de liens prend le nombre suivant de sa plage, l&#39;encode, stocke <code>code → long_url</code> dans la base de données et renvoie l&#39;URL courte.</p>
+<p><strong>Suivre un lien :</strong> le service cherche le code dans le cache, puis dans la base de données s&#39;il n&#39;y est pas, et répond par une redirection. Quelques liens populaires reçoivent la plupart des clics : un cache des liens les plus demandés absorbe donc la plupart des lectures.</p>
+<p>Les serveurs ne gardent aucun état : vous ajoutez donc des serveurs derrière le load balancer à mesure que le trafic augmente.</p>
+<h2 id="301-ou-302">301 ou 302 ?</h2>
+<div data-table-scroll><table>
+<thead>
+<tr>
+<th>Redirection</th>
+<th>Comportement du navigateur</th>
+<th>Adapté pour</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>301</code></td>
+<td>Mise en cache : les clics suivants peuvent éviter votre serveur</td>
+<td>Moins de charge, des liens permanents</td>
+</tr>
+<tr>
+<td><code>302</code></td>
+<td>Chaque clic revient à votre serveur</td>
+<td>Compter les clics, des liens modifiables</td>
+</tr>
+</tbody></table>
+</div>
+<p>La plupart des raccourcisseurs utilisent <code>302</code> (ou <code>307</code>), car les statistiques et la possibilité de modifier ou de désactiver un lien comptent plus que les requêtes économisées.</p>
+<h2 id="compter-les-clics-sans-ralentir-les-redirections">Compter les clics sans ralentir les redirections</h2>
+<p>Mettre à jour une ligne de compteur à chaque clic ajoute une écriture sur le chemin le plus fréquenté, et les liens populaires font d&#39;une seule ligne un goulot d&#39;étranglement. À la place, la redirection envoie un petit événement de clic dans une file et répond immédiatement. Des workers lisent la file et mettent à jour les compteurs par lots, toutes les quelques secondes.</p>
+<h2 id="chaque-panne-et-ce-qui-se-passe">Chaque panne, et ce qui se passe</h2>
+<div data-table-scroll><table>
+<thead>
+<tr>
+<th>Le problème</th>
+<th>Ce qui se passe</th>
+<th>Résultat</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Le cache est en panne</td>
+<td>Chaque redirection lit la base de données</td>
+<td>Plus lent, mais cela marche si la base de données supporte la charge</td>
+</tr>
+<tr>
+<td>Un serveur de liens tombe</td>
+<td>Le load balancer cesse de lui envoyer du trafic</td>
+<td>Le reste de sa plage d&#39;ID est perdu ; aucun doublon</td>
+</tr>
+<tr>
+<td>Le service de plages d&#39;ID est en panne</td>
+<td>Les serveurs continuent avec les plages qu&#39;ils ont</td>
+<td>Les nouvelles plages attendent ; les plages en cours durent un moment</td>
+</tr>
+<tr>
+<td>La file des clics est lente</td>
+<td>Les événements attendent dans la file</td>
+<td>Les compteurs prennent du retard ; les redirections restent rapides</td>
+</tr>
+<tr>
+<td>Un lien est supprimé</td>
+<td>Le cache peut encore le contenir</td>
+<td>Supprimez aussi la clé du cache, ou attendez la fin de son TTL</td>
+</tr>
+</tbody></table>
+</div>
+<h2 id="les-details-que-demandent-les-recruteurs">Les détails que demandent les recruteurs</h2>
+<ul>
+<li><strong>Les alias personnalisés.</strong> Il faut vérifier que <code>lt.io/summer-sale</code> est unique à la création, et séparer ces alias des codes générés, par exemple avec un préfixe réservé ou une longueur minimale.</li>
+<li><strong>L&#39;expiration.</strong> Stockez <code>expires_at</code>, vérifiez-le à chaque redirection et supprimez les liens expirés en arrière-plan.</li>
+<li><strong>Les abus.</strong> Comparez les nouvelles URL à des listes de sites malveillants et de phishing, et limitez le nombre de créations par utilisateur ou par IP.</li>
+<li><strong>Plusieurs régions.</strong> Répliquez les liens vers des réplicas de lecture proches des utilisateurs ; les écritures peuvent aller vers un seul primaire, puisqu&#39;elles sont rares.</li>
+<li><strong>Le sharding.</strong> Inutile à 600 Go par an. Si le volume augmente, répartissez par code : chaque redirection connaît son code, donc elle connaît son shard.</li>
+</ul>
+<h2 id="la-reponse-en-bref">La réponse en bref</h2>
+<ol>
+<li>Commencez par estimer : environ 40 écritures et 4 000 lectures par seconde, 600 Go par an.</li>
+<li>Donnez à chaque lien un nombre unique tiré de plages attribuées d&#39;avance, et encodez-le en base62.</li>
+<li>Stockez <code>code → long_url</code> dans une base de données, avec le code comme clé.</li>
+<li>Servez les redirections à travers un cache, depuis des serveurs sans état derrière un load balancer.</li>
+<li>Utilisez <code>302</code> pour garder les statistiques de clics, et comptez les clics à travers une file, par lots.</li>
+<li>Ajoutez en plus les alias personnalisés, l&#39;expiration et la vérification des abus.</li>
+</ol>
+`,headings:[{id:`d-abord-les-chiffres`,text:`D'abord les chiffres`},{id:`la-version-naive`,text:`La version naïve`},{id:`generer-des-codes-uniques`,text:`Générer des codes uniques`},{id:`la-conception`,text:`La conception`},{id:`301-ou-302`,text:`301 ou 302 ?`},{id:`compter-les-clics-sans-ralentir-les-redirections`,text:`Compter les clics sans ralentir les redirections`},{id:`chaque-panne-et-ce-qui-se-passe`,text:`Chaque panne, et ce qui se passe`},{id:`les-details-que-demandent-les-recruteurs`,text:`Les détails que demandent les recruteurs`},{id:`la-reponse-en-bref`,text:`La réponse en bref`}],article:{urlPath:`/fr/blog/system-design/url-shortener/`,date:`2026-12-21`}})})}));
