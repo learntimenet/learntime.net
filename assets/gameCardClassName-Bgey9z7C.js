@@ -1,0 +1,1 @@
+var e=`rounded-3xl border border-border bg-surface p-6 shadow-2xl shadow-brand/10 max-sm:p-4`;export{e as t};

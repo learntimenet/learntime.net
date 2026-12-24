@@ -1,0 +1,1 @@
+import{n as e}from"./cn-D8DQR1tP.js";import{t}from"./VisualizerPageContent-D_TNNE0q.js";import{t as n}from"./visualizers-ByeCbvRE.js";var r=e();function i({slug:e,...i}){let a=n.find(t=>t.slug===e);if(!a)throw Error(`No visualizer "${e}"`);return(0,r.jsx)(t,{visualizer:a,...i})}export{i as t};
