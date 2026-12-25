@@ -1,0 +1,1 @@
+function e(e,t){let{from:n,to:r,insert:i,select:a}=t;e.setSelectionRange(n,r),(n!==r||i)&&(typeof document.execCommand==`function`&&(i?document.execCommand(`insertText`,!1,i):document.execCommand(`delete`))||(e.setRangeText(i,n,r,`end`),e.dispatchEvent(new Event(`input`,{bubbles:!0})))),a&&e.setSelectionRange(...a)}export{e as t};

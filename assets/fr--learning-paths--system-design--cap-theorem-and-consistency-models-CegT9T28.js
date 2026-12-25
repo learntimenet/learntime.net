@@ -1,0 +1,85 @@
+import{A as e,t}from"./LoaderHider-B-nmpV3c.js";import{n,r}from"./cn-D8DQR1tP.js";import{t as i}from"./LearningPathPage-CnMShUsX.js";var a=r(),o=e(),s=n();(0,o.createRoot)(document.getElementById(`root`)).render((0,s.jsx)(a.StrictMode,{children:(0,s.jsx)(t,{children:(0,s.jsx)(i,{path:{slug:`system-design`,name:`la conception de systèmes`,description:`Un parcours pas à pas pour apprendre la conception de systèmes (system design)\xA0: le trajet des requêtes, la montée en charge, les bases de données, le cache et les files de messages, la cohérence, puis des problèmes de conception classiques et la préparation aux entretiens.`,keywords:`apprendre le system design, conception de systèmes, roadmap system design, parcours system design, préparation entretien system design, comment apprendre le system design, systèmes distribués pour débutants, architecture backend`,level:`Intermediate`,prerequisites:`savoir créer une petite application web avec une base de données.`,accentClassName:`bg-emerald-500`,stages:[{title:`Les fondations`,description:`Toute conception part de la requête d'un utilisateur et de quelques chiffres. Connaissez chaque étape, et ce qui est rapide ou lent.`,steps:[{id:`what-happens-when-you-type-a-url`,href:`/blog/web/what-happens-when-you-type-a-url/`,url:`/fr/learning-paths/system-design/what-happens-when-you-type-a-url/`,note:`DNS, TCP, TLS et HTTP\xA0: tout le trajet d'une requête, la base de toute conception.`,minutes:20,title:`Que se passe-t-il quand vous tapez une URL et appuyez sur Entrée`,kind:`Article`},{id:`latency-numbers-every-engineer-should-know`,href:`/blog/architecture/latency-numbers-every-engineer-should-know/`,url:`/fr/learning-paths/system-design/latency-numbers-every-engineer-should-know/`,note:`Les vitesses de la mémoire, du disque et du réseau, et comment estimer une charge en quelques calculs rapides.`,minutes:30,title:`Latence, débit et les chiffres que tout développeur devrait connaître`,kind:`Article`},{id:`vertical-vs-horizontal-scaling`,href:`/blog/architecture/vertical-vs-horizontal-scaling/`,url:`/fr/learning-paths/system-design/vertical-vs-horizontal-scaling/`,note:`Des machines plus grosses ou plus de machines, et pourquoi les serveurs ne devraient garder aucun état.`,minutes:30,title:`La montée en charge expliquée\xA0: verticale ou horizontale, et serveurs sans état`,kind:`Article`},{id:`rest-api-design-best-practices`,href:`/blog/web/rest-api-design-best-practices/`,url:`/fr/learning-paths/system-design/rest-api-design-best-practices/`,note:`L'API est le contrat de votre système\xA0: les URL, les codes de statut, les erreurs et la pagination.`,minutes:20,title:`10 règles pour concevoir une API REST qui vieillit bien`,kind:`Article`}]},{title:`Les données`,description:`La plupart des systèmes sont lents ou faux à cause de leurs données. Apprenez à les stocker, à les retrouver vite et à les répartir sur plusieurs machines.`,steps:[{id:`sql-vs-nosql`,href:`/blog/databases/sql-vs-nosql/`,url:`/fr/learning-paths/system-design/sql-vs-nosql/`,note:`Les bases relationnelles, orientées documents, clé-valeur et orientées colonnes, et les points forts de chacune.`,minutes:30,title:`SQL ou NoSQL\xA0: comment choisir sa base de données`,kind:`Article`},{id:`database-indexes-explained`,href:`/blog/databases/database-indexes-explained/`,url:`/fr/learning-paths/system-design/database-indexes-explained/`,note:`Comment un index remplace un parcours complet par une recherche rapide, et ce qu'il coûte à l'écriture.`,minutes:30,title:`Les index de base de données expliqués`,kind:`Article`},{id:`replication-and-sharding-explained`,href:`/blog/databases/replication-and-sharding-explained/`,url:`/fr/learning-paths/system-design/replication-and-sharding-explained/`,note:`Des copies pour la lecture et la sécurité, des partitions pour la taille, et les problèmes que les deux apportent.`,minutes:45,title:`La réplication et le sharding expliqués`,kind:`Article`},{id:`scale-database-vertically-or-horizontally`,href:`/blog/databases/scale-database-vertically-or-horizontally/`,url:`/fr/learning-paths/system-design/scale-database-vertically-or-horizontally/`,note:`Faites la synthèse\xA0: quand une machine plus grosse suffit, et quand il faut répartir la charge sur plusieurs.`,minutes:20,title:`Base de données\xA0: monter en charge verticalement ou horizontalement\xA0?`,kind:`Article`},{id:`databases-jpa-interview-questions`,href:`/interview/databases-jpa/`,url:`/fr/learning-paths/system-design/databases-jpa-interview-questions/`,note:`Les transactions, les niveaux d'isolation et les index, avec des réponses claires.`,minutes:45,title:`Questions d'entretien Bases de données et JPA`,kind:`Interview questions`}]},{title:`Les briques de base`,description:`Les load balancers, les caches, les files de messages et les limites de débit apparaissent dans presque toutes les conceptions. Apprenez ce que chacun résout et ce qu'il coûte.`,steps:[{id:`load-balancers-explained`,href:`/blog/architecture/load-balancers-explained/`,url:`/fr/learning-paths/system-design/load-balancers-explained/`,note:`Répartissez le trafic entre des serveurs\xA0: les algorithmes, les health checks, et la couche 4 face à la couche 7.`,minutes:30,title:`Le load balancer expliqué`,kind:`Article`},{id:`http-caching-explained`,href:`/blog/web/http-caching-explained/`,url:`/fr/learning-paths/system-design/http-caching-explained/`,note:`Le cache du navigateur et du CDN\xA0: la requête la moins chère est celle qui n'atteint jamais votre serveur.`,minutes:20,title:`Le cache HTTP expliqué avec Cache-Control et ETag`,kind:`Article`},{id:`caching-without-stale-data`,href:`/blog/system-design/caching-without-stale-data/`,url:`/fr/learning-paths/system-design/caching-without-stale-data/`,note:`Le cache-aside, l'invalidation, et comment empêcher un cache stampede (ruée) de mettre la base de données à genoux.`,minutes:30,title:`Ajouter un cache sans servir de données périmées`,kind:`Article`},{id:`message-queues-explained`,href:`/blog/architecture/message-queues-explained/`,url:`/fr/learning-paths/system-design/message-queues-explained/`,note:`Découplez les services et absorbez les rafales\xA0: les files, les topics, les groupes de consommateurs et les garanties de livraison.`,minutes:45,title:`Files de messages et event streaming expliqués`,kind:`Article`},{id:`rate-limiter`,href:`/blog/system-design/rate-limiter/`,url:`/fr/learning-paths/system-design/rate-limiter/`,note:`Les fenêtres fixes, les fenêtres glissantes et les token buckets, construits sur Redis.`,minutes:30,title:`Concevoir un rate limiter pour une API`,kind:`Article`}]},{title:`Cohérence et fiabilité`,description:`Avec beaucoup de machines, d'utilisateurs et de nouvelles tentatives, le plus dur est de rester correct quand quelque chose tombe en panne.`,steps:[{id:`cap-theorem-and-consistency-models`,href:`/blog/architecture/cap-theorem-and-consistency-models/`,url:`/fr/learning-paths/system-design/cap-theorem-and-consistency-models/`,note:`La cohérence forte face à la cohérence à terme, et le compromis que fait chaque système distribué.`,minutes:30,title:`Le théorème CAP et les modèles de cohérence, expliqués`,kind:`Article`},{id:`prevent-overselling`,href:`/blog/system-design/prevent-overselling/`,url:`/fr/learning-paths/system-design/prevent-overselling/`,note:`Des milliers d'acheteurs, une dernière place\xA0: les mises à jour atomiques, les verrous et les versions.`,minutes:30,title:`Ne vendre le dernier billet qu'une seule fois`,kind:`Article`},{id:`idempotent-order-api`,href:`/blog/system-design/idempotent-order-api/`,url:`/fr/learning-paths/system-design/idempotent-order-api/`,note:`Les nouvelles tentatives et les doubles clics\xA0: les clés d'idempotence et le pattern outbox.`,minutes:30,title:`Concevoir une API de commande qui enregistre et envoie l'e-mail une seule fois`,kind:`Article`}]},{title:`Les problèmes de conception classiques`,description:`Mettez tout en pratique sur les problèmes les plus posés en entretien. Essayez d'abord chacun sur papier, puis lisez la solution.`,steps:[{id:`url-shortener`,href:`/blog/system-design/url-shortener/`,url:`/fr/learning-paths/system-design/url-shortener/`,note:`Le premier problème classique\xA0: des codes uniques, un cache pour les liens populaires et des redirections rapides.`,minutes:40,title:`Concevoir un raccourcisseur d'URL`,kind:`Article`},{id:`notification-system`,href:`/blog/system-design/notification-system/`,url:`/fr/learning-paths/system-design/notification-system/`,note:`Une file par canal, des nouvelles tentatives sans doublons et des rafales de plusieurs millions de messages.`,minutes:40,title:`Concevoir un système de notifications`,kind:`Article`},{id:`news-feed`,href:`/blog/system-design/news-feed/`,url:`/fr/learning-paths/system-design/news-feed/`,note:`La diffusion (fan-out) à l'écriture ou à la lecture, et le problème des célébrités.`,minutes:40,title:`Concevoir un fil d'actualité`,kind:`Article`}]},{title:`Préparation aux entretiens`,description:`Dans un entretien de system design, le raisonnement compte plus que les boîtes du schéma. Entraînez-vous à expliquer vos choix à voix haute.`,steps:[{id:`how-to-approach-a-system-design-interview`,href:`/blog/architecture/how-to-approach-a-system-design-interview/`,url:`/fr/learning-paths/system-design/how-to-approach-a-system-design-interview/`,note:`Un plan réutilisable pour 45 minutes\xA0: les besoins, les estimations, la conception, les points à approfondir et les compromis.`,minutes:30,title:`Comment aborder un entretien de system design`,kind:`Article`},{id:`system-design-interview-questions`,href:`/interview/system-design/`,url:`/fr/learning-paths/system-design/system-design-interview-questions/`,note:`Les questions les plus posées, avec des réponses courtes et longues. Répondez à chacune à voix haute avant de lire.`,minutes:120,title:`Questions d'entretien System design`,kind:`Interview questions`}]}]},stepId:`cap-theorem-and-consistency-models`,html:`<p>Stockez des données sur plusieurs machines et vous faites face à une question qu&#39;une base de données unique ne pose jamais : quand les machines ne sont pas d&#39;accord, quelle réponse est la bonne ? Le théorème CAP nomme le compromis, et les modèles de cohérence décrivent les choix possibles.</p>
+<h2 id="le-theoreme-cap">Le théorème CAP</h2>
+<p>Les trois lettres :</p>
+<ul>
+<li><strong>Cohérence (C, Consistency) :</strong> chaque lecture voit la dernière écriture, comme s&#39;il n&#39;existait qu&#39;une seule copie des données.</li>
+<li><strong>Disponibilité (A, Availability) :</strong> chaque requête envoyée à un nœud en état de marche reçoit une réponse, pas une erreur.</li>
+<li><strong>Tolérance au partitionnement (P, Partition tolerance) :</strong> le système continue de fonctionner quand le réseau entre les nœuds est coupé.</li>
+</ul>
+<p>Le théorème dit : <strong>quand le réseau est partitionné, vous devez choisir entre la cohérence et la disponibilité.</strong></p>
+<h3 id="pourquoi-choisir-deux-sur-trois-est-trompeur">Pourquoi « choisir deux sur trois » est trompeur</h3>
+<p>Vous ne pouvez pas choisir d&#39;ignorer les partitions : les réseaux tombent en panne, donc tout système distribué doit les tolérer. Le vrai choix porte seulement sur <strong>ce qui se passe pendant une partition</strong> :</p>
+<ul>
+<li><strong>CP :</strong> refuser certaines requêtes (renvoyer une erreur ou attendre) plutôt que de risquer des données obsolètes ou contradictoires.</li>
+<li><strong>AP :</strong> continuer à répondre des deux côtés, en acceptant que les réponses soient obsolètes ou contradictoires, et réconcilier plus tard.</li>
+</ul>
+<p>Quand le réseau va bien, un bon système vous donne les deux.</p>
+<h3 id="un-exemple">Un exemple</h3>
+<p>Deux data centers, chacun avec une copie d&#39;un solde de compte de 100 €. Le lien entre eux est coupé. Un retrait de 80 € arrive dans chacun.</p>
+<ul>
+<li>Une banque <strong>CP</strong> refuse le retrait dans un data center (ou les deux) jusqu&#39;au retour du lien. Certains utilisateurs voient des erreurs, mais le compte ne passe jamais sous zéro.</li>
+<li>Un panier d&#39;achat <strong>AP</strong> accepte les ajouts des deux côtés et fusionne les paniers plus tard. Personne ne voit d&#39;erreur ; un article supprimé peut réapparaître.</li>
+</ul>
+<p>L&#39;argent, les stocks et les réservations demandent en général du CP. Les paniers, les likes, les compteurs de vues et les fils d&#39;actualité s&#39;accommodent en général très bien de l&#39;AP.</p>
+<h2 id="pacelc-le-compromis-sans-panne">PACELC : le compromis sans panne</h2>
+<p>CAP ne parle que des partitions. <strong>PACELC</strong> ajoute le cas de tous les jours :</p>
+<blockquote>
+<p>S&#39;il y a une <strong>P</strong>artition, choisissez <strong>A</strong> ou <strong>C</strong>. Sinon (<strong>E</strong>lse), choisissez la latence (<strong>L</strong>atency) ou la <strong>C</strong>ohérence.</p>
+</blockquote>
+<p>Même avec un réseau en bonne santé, garder des réplicas fortement cohérents oblige à attendre d&#39;autres machines à chaque écriture. Les systèmes qui privilégient une faible latence acceptent donc souvent une cohérence plus faible en permanence, pas seulement pendant les pannes.</p>
+<h2 id="les-modeles-de-coherence">Les modèles de cohérence</h2>
+<p>« Cohérent » n&#39;est pas tout ou rien. Du plus fort au plus faible :</p>
+<div data-table-scroll><table>
+<thead>
+<tr>
+<th>Modèle</th>
+<th>Ce qu&#39;une lecture garantit</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Forte (linéarisable)</td>
+<td>La dernière écriture, comme s&#39;il n&#39;y avait qu&#39;une copie</td>
+</tr>
+<tr>
+<td>Séquentielle</td>
+<td>Tout le monde voit les écritures dans le même ordre, peut-être avec un peu de retard</td>
+</tr>
+<tr>
+<td>Causale</td>
+<td>Si B a été causé par A (une réponse à un post), tout le monde voit A d&#39;abord</td>
+</tr>
+<tr>
+<td>Lire ses propres écritures</td>
+<td>Vous voyez toujours vos propres changements, les autres peut-être plus tard</td>
+</tr>
+<tr>
+<td>Lectures monotones</td>
+<td>Vous ne voyez jamais les données revenir en arrière</td>
+</tr>
+<tr>
+<td>À terme (eventual)</td>
+<td>Si les écritures s&#39;arrêtent, toutes les copies finissent identiques, un peu plus tard</td>
+</tr>
+</tbody></table>
+</div>
+<p>Les modèles plus faibles coûtent moins cher et vont plus vite. Beaucoup d&#39;applications les mélangent : cohérence forte pour les paiements, lire-ses-propres-écritures pour les profils, cohérence à terme pour les compteurs de likes.</p>
+<h2 id="comment-les-systemes-obtiennent-une-coherence-forte">Comment les systèmes obtiennent une cohérence forte</h2>
+<ul>
+<li><strong>Un seul leader</strong> par donnée : toutes les écritures passent par lui, dans l&#39;ordre.</li>
+<li><strong>Les quorums :</strong> avec N copies, une écriture attend W d&#39;entre elles et une lecture en interroge R. Si <strong>W + R &gt; N</strong>, chaque lecture recoupe au moins une copie qui a la dernière écriture. Avec N = 3, W = 2 et R = 2 est un choix courant.</li>
+<li><strong>Les protocoles de consensus</strong> comme Raft ou Paxos, utilisés par etcd, ZooKeeper et beaucoup de bases de données distribuées, pour se mettre d&#39;accord sur un seul ordre des écritures même quand des machines tombent en panne.</li>
+</ul>
+<h2 id="quoi-dire-en-entretien">Quoi dire en entretien</h2>
+<p>Ne dites pas seulement « on choisit AP ». Dites quelles données ont besoin de quelle garantie, et pourquoi :</p>
+<blockquote>
+<p>« Les commandes et les paiements vont dans une base fortement cohérente. Le catalogue produits et les compteurs d&#39;avis sont servis depuis des caches et des réplicas, cohérents à terme, parce que quelques secondes de retard ne posent pas de problème ici. »</p>
+</blockquote>
+<h2 id="la-reponse-en-bref">La réponse en bref</h2>
+<ol>
+<li>CAP : pendant une partition réseau, un système doit choisir entre la cohérence et la disponibilité.</li>
+<li>Les partitions sont inévitables, donc le vrai choix est CP ou AP, et seulement tant que le réseau est coupé.</li>
+<li>PACELC ajoute le cas normal : sans panne, choisissez entre la latence et la cohérence.</li>
+<li>La cohérence est une échelle, de forte à « à terme » ; lire-ses-propres-écritures et causale se situent entre les deux.</li>
+<li>Choisissez selon le type de données : forte pour l&#39;argent et les stocks, à terme pour les compteurs et les fils d&#39;actualité.</li>
+</ol>
+`,headings:[{id:`le-theoreme-cap`,text:`Le théorème CAP`},{id:`pacelc-le-compromis-sans-panne`,text:`PACELC : le compromis sans panne`},{id:`les-modeles-de-coherence`,text:`Les modèles de cohérence`},{id:`comment-les-systemes-obtiennent-une-coherence-forte`,text:`Comment les systèmes obtiennent une cohérence forte`},{id:`quoi-dire-en-entretien`,text:`Quoi dire en entretien`},{id:`la-reponse-en-bref`,text:`La réponse en bref`}],article:{urlPath:`/fr/blog/architecture/cap-theorem-and-consistency-models/`,date:`2026-12-17`}})})}));
