@@ -10,603 +10,703 @@
   </url>
   <url>
     <loc>https://learntime.net/blog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/architecture/cap-theorem-and-consistency-models/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/architecture/docker-vs-kubernetes/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/architecture/docker-vs-virtual-machines/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/architecture/forward-proxy-vs-reverse-proxy/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/architecture/hexagonal-architecture-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/architecture/how-to-approach-a-system-design-interview/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/architecture/how-to-estimate-filesystem-storage/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/architecture/latency-numbers-every-engineer-should-know/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/architecture/layered-architecture-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/architecture/layered-vs-hexagonal-vs-vertical-slice/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/architecture/load-balancers-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/architecture/message-queues-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/architecture/monolith-vs-microservices/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/architecture/vertical-slice-architecture-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/architecture/vertical-vs-horizontal-scaling/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/ai-assisted-development-on-aws/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/amazon-api-gateway-explained/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/amazon-cloudwatch-for-developers/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/amazon-cognito-explained/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/amazon-dynamodb-for-developers/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/amazon-s3-for-developers/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/aws-caching-and-relational-databases/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/aws-cicd-codepipeline-codebuild-codedeploy/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/aws-cli-and-sdks/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/aws-deployment-strategies/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/aws-developer-associate-study-guide/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/aws-encryption-and-secrets/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/aws-iam-explained/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/aws-lambda-explained/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/aws-sam-and-cloudformation/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/aws-step-functions-explained/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/aws-x-ray-tracing/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/containers-on-aws/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/kinesis-data-streams-and-firehose/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/lambda-invocations-explained/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/securing-ai-services-bedrock/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/sqs-sns-eventbridge/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/testing-applications-on-aws/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/troubleshooting-aws-applications/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/tuning-aws-lambda/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/cheatsheet/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/cheatsheet/angular/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/cheatsheet/docker/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/cheatsheet/git/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/cheatsheet/go/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/cheatsheet/java/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/cheatsheet/javascript/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/cheatsheet/kubectl/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/cheatsheet/linux-command-line/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/cheatsheet/python/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/cheatsheet/react-hooks/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/cheatsheet/regex/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/cheatsheet/sql/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/cheatsheet/typescript/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/databases/database-indexes-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/databases/delete-old-documents-keep-latest-per-type/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/databases/lead-and-lag-in-sql/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/databases/range-partitioning-vs-consistent-hashing/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/databases/replication-and-sharding-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/databases/row-number-in-sql/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/databases/scale-database-vertically-or-horizontally/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/databases/scale-postgresql-vertically-or-horizontally/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/databases/sql-joins-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/databases/sql-vs-nosql/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/essentials/12-practical-web-projects-using-html-css-and-javascript/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/essentials/a-star-search-algorithm/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/essentials/big-o-notation-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/essentials/claude-certified-associate-foundations-study-guide/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/essentials/cloudflare-nginx2root/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/essentials/git-merge-vs-rebase/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/essentials/gitleaks-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/essentials/how-ssh-works/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/essentials/how-to-read-a-stack-trace/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/essentials/how-to-undo-almost-anything-in-git/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/essentials/linux-file-permissions-explained/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/essentials/meta-cuttlefish-on-mac/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/essentials/processes-vs-threads/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/essentials/publish-expo-app-google-play/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/essentials/team-processes-to-agree-on-as-a-tech-lead/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/essentials/uber-agent-skills-evals/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/angular-signals-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/css-basics/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/fetching-data-in-react/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/forms-in-react/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/html-basics/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/javascript-basics/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/javascript-event-loop-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/modern-css-reset/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/modern-javascript-for-react/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/promises-and-async-await-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/react-components-jsx-and-props/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/react-context-vs-redux-vs-zustand/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/react-form-plain-react-hook-form-zod/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/react-state-usestate/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/react-useeffect-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/testing-react-components/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/the-dom-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/typescript-for-react/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/frontend/usememo-vs-usecallback/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/build-a-rest-api-with-spring-boot/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/dockerize-a-spring-boot-app/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/hibernate-encrypted-annotation/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/how-hashmap-works-in-java/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/java-classes-and-objects/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/java-collections-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/java-concurrency-basics/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/java-control-flow-if-switch-loops/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/java-exceptions-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/java-inheritance-interfaces-polymorphism/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/java-records-enums-sealed-classes/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/java-scoped-values-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/java-streams-and-lambdas-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/java-variables-types-and-operators/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/java-virtual-threads-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/jdbc-and-jpa-basics/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/join-fetch-with-pagination/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/maven-and-gradle-basics/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/securing-a-spring-boot-api/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/solid-principles-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/spring-dependency-injection-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/spring-modulith-explained/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/spring-transactional-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/java/unit-testing-java-with-junit/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/leetcode/best-time-to-buy-and-sell-stock/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/leetcode/binary-search/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/leetcode/climbing-stairs/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/leetcode/contains-duplicate/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/leetcode/group-anagrams/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/leetcode/longest-substring-without-repeating-characters/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/leetcode/maximum-subarray/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/leetcode/merge-two-sorted-lists/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/leetcode/number-of-islands/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/leetcode/product-of-array-except-self/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/leetcode/two-sum/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/leetcode/valid-anagram/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/leetcode/valid-parentheses/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/projects/bmi-calculator/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/projects/calculator/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/projects/countdown-timer/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/projects/hash-generator/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/projects/music-player/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/projects/password-generator/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/projects/qr-code-generator/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/projects/quiz-app/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/projects/tic-tac-toe-game/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/projects/todo-list-app/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/projects/typing-speed-test/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/projects/weather-app/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/system-design/caching-without-stale-data/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/system-design/chat-system/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/system-design/distributed-cache/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/system-design/github-agent-host-protocol/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/system-design/idempotent-order-api/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/system-design/news-feed/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/system-design/notification-system/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/system-design/prevent-overselling/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/system-design/rate-limiter/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/system-design/uber-shard-manager/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/system-design/url-shortener/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/web/authentication-patterns/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/web/backlinks-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/web/cors-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/web/hashing-vs-encryption-vs-encoding/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/web/how-dns-works/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/web/how-https-works/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/web/http-caching-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/web/http-status-codes-explained/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/web/jwt-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/web/oauth2-and-openid-connect-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/web/rest-api-design-best-practices/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/web/tcp-vs-udp/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/web/web-push-notifications-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/web/websockets-explained/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/web/what-happens-when-you-type-a-url/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/contact/</loc>
@@ -614,7 +714,7 @@
   </url>
   <url>
     <loc>https://learntime.net/daily/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/exams/</loc>
@@ -622,47 +722,47 @@
   </url>
   <url>
     <loc>https://learntime.net/exams/aws-cloud-practitioner/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/exams/aws-developer-associate/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/exams/azure-fundamentals/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/exams/claude-associate-foundations-2/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/exams/claude-associate-foundations-3/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/exams/claude-associate-foundations-4/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/exams/claude-associate-foundations-5/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/exams/claude-associate-foundations/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/exams/java-se-21-developer/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/exams/kubernetes-cloud-native-associate/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/exams/professional-scrum-master/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/</loc>
@@ -678,7 +778,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/architecture/cap-theorem-and-consistency-models/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/architecture/docker-vs-kubernetes/</loc>
@@ -686,7 +786,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/architecture/docker-vs-virtual-machines/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/architecture/forward-proxy-vs-reverse-proxy/</loc>
@@ -694,79 +794,79 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/architecture/hexagonal-architecture-explained/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/architecture/how-to-approach-a-system-design-interview/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/architecture/how-to-estimate-filesystem-storage/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/architecture/latency-numbers-every-engineer-should-know/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/architecture/layered-architecture-explained/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/architecture/layered-vs-hexagonal-vs-vertical-slice/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/architecture/load-balancers-explained/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/architecture/message-queues-explained/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/architecture/monolith-vs-microservices/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/architecture/vertical-slice-architecture-explained/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/architecture/vertical-vs-horizontal-scaling/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/cheatsheet/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/cheatsheet/angular/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/cheatsheet/docker/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/cheatsheet/git/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/cheatsheet/go/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/cheatsheet/java/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/cheatsheet/javascript/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/cheatsheet/kubectl/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/cheatsheet/linux-command-line/</loc>
@@ -774,11 +874,11 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/cheatsheet/python/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/cheatsheet/react-hooks/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/cheatsheet/regex/</loc>
@@ -786,7 +886,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/cheatsheet/sql/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/cheatsheet/typescript/</loc>
@@ -794,7 +894,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/databases/database-indexes-explained/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/databases/delete-old-documents-keep-latest-per-type/</loc>
@@ -806,11 +906,11 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/databases/range-partitioning-vs-consistent-hashing/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/databases/replication-and-sharding-explained/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/databases/row-number-in-sql/</loc>
@@ -818,11 +918,11 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/databases/scale-database-vertically-or-horizontally/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/databases/scale-postgresql-vertically-or-horizontally/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/databases/sql-joins-explained/</loc>
@@ -830,11 +930,11 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/databases/sql-vs-nosql/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/essentials/12-practical-web-projects-using-html-css-and-javascript/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/essentials/a-star-search-algorithm/</loc>
@@ -850,19 +950,19 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/essentials/cloudflare-nginx2root/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/essentials/git-merge-vs-rebase/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/essentials/gitleaks-explained/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/essentials/how-ssh-works/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/essentials/how-to-read-a-stack-trace/</loc>
@@ -878,7 +978,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/essentials/meta-cuttlefish-on-mac/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/essentials/processes-vs-threads/</loc>
@@ -886,19 +986,19 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/essentials/publish-expo-app-google-play/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/essentials/team-processes-to-agree-on-as-a-tech-lead/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/essentials/uber-agent-skills-evals/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/angular-signals-explained/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/css-basics/</loc>
@@ -906,19 +1006,19 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/fetching-data-in-react/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/forms-in-react/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/html-basics/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/javascript-basics/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/javascript-event-loop-explained/</loc>
@@ -926,43 +1026,43 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/modern-css-reset/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/modern-javascript-for-react/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/promises-and-async-await-explained/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/react-components-jsx-and-props/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/react-context-vs-redux-vs-zustand/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/react-form-plain-react-hook-form-zod/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/react-state-usestate/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/react-useeffect-explained/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/testing-react-components/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/the-dom-explained/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/typescript-for-react/</loc>
@@ -970,91 +1070,91 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/frontend/usememo-vs-usecallback/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/build-a-rest-api-with-spring-boot/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/dockerize-a-spring-boot-app/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/hibernate-encrypted-annotation/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/how-hashmap-works-in-java/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/java-classes-and-objects/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/java-collections-explained/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/java-concurrency-basics/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/java-control-flow-if-switch-loops/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/java-exceptions-explained/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/java-inheritance-interfaces-polymorphism/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/java-records-enums-sealed-classes/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/java-scoped-values-explained/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/java-streams-and-lambdas-explained/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/java-variables-types-and-operators/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/java-virtual-threads-explained/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/jdbc-and-jpa-basics/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/join-fetch-with-pagination/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/maven-and-gradle-basics/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/securing-a-spring-boot-api/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/solid-principles-explained/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/spring-dependency-injection-explained/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/spring-modulith-explained/</loc>
@@ -1062,15 +1162,15 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/spring-transactional-explained/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/java/unit-testing-java-with-junit/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/leetcode/best-time-to-buy-and-sell-stock/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/leetcode/binary-search/</loc>
@@ -1078,23 +1178,23 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/leetcode/climbing-stairs/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/leetcode/contains-duplicate/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/leetcode/group-anagrams/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/leetcode/longest-substring-without-repeating-characters/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/leetcode/maximum-subarray/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/leetcode/merge-two-sorted-lists/</loc>
@@ -1106,15 +1206,15 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/leetcode/product-of-array-except-self/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/leetcode/two-sum/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/leetcode/valid-anagram/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/leetcode/valid-parentheses/</loc>
@@ -1122,95 +1222,95 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/projects/bmi-calculator/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/projects/calculator/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/projects/countdown-timer/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/projects/hash-generator/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/projects/music-player/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/projects/password-generator/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/projects/qr-code-generator/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/projects/quiz-app/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/projects/tic-tac-toe-game/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/projects/todo-list-app/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/projects/typing-speed-test/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/projects/weather-app/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/system-design/caching-without-stale-data/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/system-design/chat-system/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/system-design/distributed-cache/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/system-design/github-agent-host-protocol/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/system-design/idempotent-order-api/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/system-design/news-feed/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/system-design/notification-system/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/system-design/prevent-overselling/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/system-design/rate-limiter/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/system-design/uber-shard-manager/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/system-design/url-shortener/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/web/authentication-patterns/</loc>
@@ -1218,11 +1318,11 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/web/backlinks-explained/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/web/cors-explained/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/blog/web/hashing-vs-encryption-vs-encoding/</loc>
@@ -1590,39 +1690,39 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/aws-developer-associate/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/docker/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/java/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/javascript/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/python/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/react/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/sql/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/system-design/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/memes/</loc>
@@ -1914,7 +2014,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/sitemap/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/tools/</loc>
@@ -2566,123 +2666,123 @@
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/aws-developer-associate/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/docker/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/java/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/javascript/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/python/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/react/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/sql/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/system-design/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/ai-fix/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/blockers/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/commit-messages/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/console-log/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/deadline/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/email-regex/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/estimates/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/friday-deploy/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/git-blame/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/hard-refresh/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/merge-conflict/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/missing-comma/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/naming-things/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/npm-install/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/pull-request-size/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/quick-call/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/reading-the-docs/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/rubber-duck/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/senior-secret/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/works-on-my-machine/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/playgrounds/</loc>
@@ -2710,31 +2810,31 @@
   </url>
   <url>
     <loc>https://learntime.net/products/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/bulk-files-creator-extension/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/cheat-sheets-ebook/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/claude-associate-exams-ebook/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/code-snippets-extension/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/coding-problems-ebook/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/daily-timekeeper-extension/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/developer-quiz-book-ebook/</loc>
@@ -2746,31 +2846,31 @@
   </url>
   <url>
     <loc>https://learntime.net/products/javascript-projects-ebook/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/jira-description-slides-extension/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/jira-replace-all-extension/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/react-explorer-extension/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/replayit-extension/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/speed-code-extension/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/spring-explorer-extension/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/sql-by-example-ebook/</loc>
@@ -2782,15 +2882,47 @@
   </url>
   <url>
     <loc>https://learntime.net/quiz/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/angular/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/quiz/aws-cicd/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/quiz/aws-containers-and-testing/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/quiz/aws-data-stores/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/quiz/aws-iam-and-sdk/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/quiz/aws-lambda-and-api-gateway/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/quiz/aws-messaging/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/quiz/aws-security/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/quiz/aws-troubleshooting-and-optimization/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/aws/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/cpp/</loc>
@@ -2798,99 +2930,99 @@
   </url>
   <url>
     <loc>https://learntime.net/quiz/css/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/docker/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/git/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/go/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/html/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/java/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/javascript/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/kafka/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/kubernetes/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/linux/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/microservices/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/nodejs/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/postgresql/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/python/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/react-hook-form-zod/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/react/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/redis/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/rest-api/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/rust/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/spring/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/sql/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/system-design/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/typescript/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/sitemap/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/tools/</loc>

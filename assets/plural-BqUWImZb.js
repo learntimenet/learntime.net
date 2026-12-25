@@ -1,0 +1,1 @@
+import{t as e}from"./formatCount-BHL5u7HS.js";import{t}from"./unitWord-C6apEw1l.js";function n(n,r){return`${e(n)} ${t(n,r)}`}export{n as t};

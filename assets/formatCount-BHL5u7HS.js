@@ -1,0 +1,1 @@
+import{r as e}from"./translateTemplate-BT3oZvKl.js";function t(t){return t.toLocaleString(e())}export{t};

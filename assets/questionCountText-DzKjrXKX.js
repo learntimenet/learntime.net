@@ -1,1 +1,0 @@
-import{n as e,t}from"./translateTemplate-C-GyklU9.js";function n(n){return n===1?e(`1 question`):t(`{count} questions`,{count:n})}export{n as t};

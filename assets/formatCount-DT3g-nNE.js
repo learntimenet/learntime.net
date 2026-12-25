@@ -1,1 +1,0 @@
-import{r as e}from"./translateTemplate-C-GyklU9.js";function t(t){return t.toLocaleString(e())}export{t};

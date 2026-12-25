@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./translateTemplate-BT3oZvKl.js";import{t as n}from"./formatCount-BHL5u7HS.js";function r(n,[r,i]){return e(new Intl.PluralRules(t()).select(n)===`one`?r:i)}function i(e,t){return`${n(e)} ${r(e,t)}`}export{r as n,i as t};
