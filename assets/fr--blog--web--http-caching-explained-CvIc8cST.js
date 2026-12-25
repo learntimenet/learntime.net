@@ -1,0 +1,99 @@
+import{A as e,t}from"./LoaderHider-DmUubmjU.js";import{n,r}from"./cn-D8DQR1tP.js";import{t as i}from"./BlogArticlePage-6386Ms-i.js";var a=r(),o=e(),s=n();(0,o.createRoot)(document.getElementById(`root`)).render((0,s.jsx)(a.StrictMode,{children:(0,s.jsx)(t,{children:(0,s.jsx)(i,{article:{title:`Le cache HTTP expliqué avec Cache-Control et ETag`,description:`Comment les navigateurs et les CDN décident de réutiliser une réponse, avec Cache-Control, ETag, Last-Modified et 304 Not Modified. Et les réglages qui marchent pour le HTML, les assets versionnés, les API et les données privées.`,date:`2026-12-22`,urlPath:`/fr/blog/web/http-caching-explained/`,html:`<p>La requête la plus rapide est celle que vous n&#39;envoyez pas. Le cache HTTP permet aux navigateurs et aux CDN de réutiliser des réponses au lieu de les télécharger à nouveau, et quelques en-têtes suffisent à tout contrôler. Bien réglés, ils rendent les pages instantanées ; mal réglés, ils montrent d&#39;anciennes versions aux utilisateurs après chaque déploiement.</p>
+<h2 id="les-deux-questions-que-se-pose-chaque-cache">Les deux questions que se pose chaque cache</h2>
+<p>Quand un cache a une réponse en réserve, il se demande :</p>
+<ol>
+<li><strong>Est-elle encore fraîche ?</strong> Si oui, il l&#39;utilise sans contacter le serveur du tout.</li>
+<li><strong>Si elle est périmée, a-t-elle changé ?</strong> Il demande au serveur. Si rien n&#39;a changé, le serveur répond <code>304 Not Modified</code> sans corps, et le cache réutilise sa copie.</li>
+</ol>
+<p>La fraîcheur économise toute la requête. La revalidation économise le téléchargement, mais coûte quand même un aller-retour.</p>
+<h2 id="la-fraicheur-avec-cache-control">La fraîcheur avec Cache-Control</h2>
+<p>Le serveur dit combien de temps une réponse reste fraîche :</p>
+<div data-code-panel><pre class="shiki shiki-themes github-light-default github-dark-default code-block" tabindex="0"><code><span class="line"><span>Cache-Control: max-age=3600</span></span></code></pre><button type="button" data-copy-code><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.75" y="8.75" width="11.5" height="11.5" rx="2.5"/><path d="M15.25 8.75V6.25a2.5 2.5 0 0 0-2.5-2.5h-6.5a2.5 2.5 0 0 0-2.5 2.5v6.5a2.5 2.5 0 0 0 2.5 2.5h2.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span data-copy-tip>Copy</span></button></div><p>Pendant une heure, le navigateur réutilise la réponse sans rien demander. Les directives les plus utiles :</p>
+<div data-table-scroll><table>
+<thead>
+<tr>
+<th>Directive</th>
+<th>Signification</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>max-age=N</code></td>
+<td>Fraîche pendant N secondes</td>
+</tr>
+<tr>
+<td><code>s-maxage=N</code></td>
+<td>Comme <code>max-age</code>, mais seulement pour les caches partagés comme les CDN</td>
+</tr>
+<tr>
+<td><code>no-cache</code></td>
+<td>La stocker, mais vérifier auprès du serveur <strong>avant chaque utilisation</strong></td>
+</tr>
+<tr>
+<td><code>no-store</code></td>
+<td>Ne pas la stocker du tout</td>
+</tr>
+<tr>
+<td><code>private</code></td>
+<td>Seul le navigateur de l&#39;utilisateur peut la stocker, pas un CDN</td>
+</tr>
+<tr>
+<td><code>public</code></td>
+<td>N&#39;importe quel cache peut la stocker, même si la requête contenait des identifiants</td>
+</tr>
+<tr>
+<td><code>immutable</code></td>
+<td>Ne change jamais : ne pas revalider, même quand l&#39;utilisateur recharge la page</td>
+</tr>
+<tr>
+<td><code>stale-while-revalidate=N</code></td>
+<td>Après expiration, servir l&#39;ancienne copie pendant N secondes de plus tout en la rafraîchissant en arrière-plan</td>
+</tr>
+</tbody></table>
+</div>
+<p>Le nom <code>no-cache</code> trompe beaucoup de monde : il n&#39;interdit pas la mise en cache, il interdit d&#39;utiliser le cache <em>sans vérifier</em>. Pour interdire le stockage, utilisez <code>no-store</code>.</p>
+<h2 id="la-revalidation-avec-etag-et-last-modified">La revalidation avec ETag et Last-Modified</h2>
+<p>Pour rendre la revalidation possible, le serveur étiquette chaque réponse.</p>
+<p>Un <strong>ETag</strong> est un identifiant du contenu, souvent un hash :</p>
+<div data-code-panel><pre class="shiki shiki-themes github-light-default github-dark-default code-block" tabindex="0"><code><span class="line"><span>ETag: "5f2a9c"</span></span></code></pre><button type="button" data-copy-code><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.75" y="8.75" width="11.5" height="11.5" rx="2.5"/><path d="M15.25 8.75V6.25a2.5 2.5 0 0 0-2.5-2.5h-6.5a2.5 2.5 0 0 0-2.5 2.5v6.5a2.5 2.5 0 0 0 2.5 2.5h2.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span data-copy-tip>Copy</span></button></div><p>Quand la copie est périmée, le navigateur demande :</p>
+<div data-code-panel><pre class="shiki shiki-themes github-light-default github-dark-default code-block" tabindex="0"><code><span class="line"><span>GET /api/products</span></span>
+<span class="line"><span>If-None-Match: "5f2a9c"</span></span></code></pre><button type="button" data-copy-code><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.75" y="8.75" width="11.5" height="11.5" rx="2.5"/><path d="M15.25 8.75V6.25a2.5 2.5 0 0 0-2.5-2.5h-6.5a2.5 2.5 0 0 0-2.5 2.5v6.5a2.5 2.5 0 0 0 2.5 2.5h2.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span data-copy-tip>Copy</span></button></div><p>Si le contenu a toujours cet ETag, le serveur répond :</p>
+<div data-code-panel><pre class="shiki shiki-themes github-light-default github-dark-default code-block" tabindex="0"><code><span class="line"><span>HTTP/1.1 304 Not Modified</span></span>
+<span class="line"><span>ETag: "5f2a9c"</span></span></code></pre><button type="button" data-copy-code><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.75" y="8.75" width="11.5" height="11.5" rx="2.5"/><path d="M15.25 8.75V6.25a2.5 2.5 0 0 0-2.5-2.5h-6.5a2.5 2.5 0 0 0-2.5 2.5v6.5a2.5 2.5 0 0 0 2.5 2.5h2.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span data-copy-tip>Copy</span></button></div><p>Aucun corps n&#39;est envoyé, seulement les en-têtes. <strong>Last-Modified</strong> fonctionne de la même façon avec une date et <code>If-Modified-Since</code>, mais il est moins précis : il ne distingue pas deux changements faits dans la même seconde.</p>
+<h2 id="les-reglages-qui-marchent">Les réglages qui marchent</h2>
+<h3 id="les-assets-versionnes">Les assets versionnés</h3>
+<p>Les outils de build nomment les fichiers d&#39;après leur contenu, comme <code>app.3f9c2.js</code>. Une nouvelle version reçoit un nouveau nom, donc l&#39;ancien fichier peut rester en cache pour toujours :</p>
+<div data-code-panel><pre class="shiki shiki-themes github-light-default github-dark-default code-block" tabindex="0"><code><span class="line"><span>Cache-Control: public, max-age=31536000, immutable</span></span></code></pre><button type="button" data-copy-code><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.75" y="8.75" width="11.5" height="11.5" rx="2.5"/><path d="M15.25 8.75V6.25a2.5 2.5 0 0 0-2.5-2.5h-6.5a2.5 2.5 0 0 0-2.5 2.5v6.5a2.5 2.5 0 0 0 2.5 2.5h2.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span data-copy-tip>Copy</span></button></div><p>Pour la plupart des sites, c&#39;est de loin le plus gros gain du cache.</p>
+<h3 id="les-pages-html">Les pages HTML</h3>
+<p>Le HTML doit pointer vers les noms d&#39;assets les plus récents, donc il faut toujours le vérifier :</p>
+<div data-code-panel><pre class="shiki shiki-themes github-light-default github-dark-default code-block" tabindex="0"><code><span class="line"><span>Cache-Control: no-cache</span></span></code></pre><button type="button" data-copy-code><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.75" y="8.75" width="11.5" height="11.5" rx="2.5"/><path d="M15.25 8.75V6.25a2.5 2.5 0 0 0-2.5-2.5h-6.5a2.5 2.5 0 0 0-2.5 2.5v6.5a2.5 2.5 0 0 0 2.5 2.5h2.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span data-copy-tip>Copy</span></button></div><p>Avec un ETag, une page inchangée ne coûte qu&#39;un rapide <code>304</code>, et un déploiement est visible dès la visite suivante.</p>
+<h3 id="les-reponses-d-api">Les réponses d&#39;API</h3>
+<p>Des données publiques qui changent de temps en temps, comme une liste de produits, peuvent être mises en cache brièvement et rafraîchies en arrière-plan :</p>
+<div data-code-panel><pre class="shiki shiki-themes github-light-default github-dark-default code-block" tabindex="0"><code><span class="line"><span>Cache-Control: public, max-age=60, stale-while-revalidate=300</span></span></code></pre><button type="button" data-copy-code><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.75" y="8.75" width="11.5" height="11.5" rx="2.5"/><path d="M15.25 8.75V6.25a2.5 2.5 0 0 0-2.5-2.5h-6.5a2.5 2.5 0 0 0-2.5 2.5v6.5a2.5 2.5 0 0 0 2.5 2.5h2.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span data-copy-tip>Copy</span></button></div><h3 id="les-donnees-privees-ou-sensibles">Les données privées ou sensibles</h3>
+<p>La page de compte d&#39;un utilisateur ou son solde bancaire ne doivent jamais être stockés par un cache partagé, et souvent pas stockés du tout :</p>
+<div data-code-panel><pre class="shiki shiki-themes github-light-default github-dark-default code-block" tabindex="0"><code><span class="line"><span>Cache-Control: private, no-store</span></span></code></pre><button type="button" data-copy-code><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.75" y="8.75" width="11.5" height="11.5" rx="2.5"/><path d="M15.25 8.75V6.25a2.5 2.5 0 0 0-2.5-2.5h-6.5a2.5 2.5 0 0 0-2.5 2.5v6.5a2.5 2.5 0 0 0 2.5 2.5h2.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span data-copy-tip>Copy</span></button></div><h2 id="les-cdn-et-l-en-tete-vary">Les CDN et l&#39;en-tête Vary</h2>
+<p>Un CDN garde en cache une copie par URL, pour tout le monde. Si la réponse dépend d&#39;un en-tête de la requête, dites-le avec <code>Vary</code>, sinon un utilisateur peut recevoir la version d&#39;un autre :</p>
+<div data-code-panel><pre class="shiki shiki-themes github-light-default github-dark-default code-block" tabindex="0"><code><span class="line"><span>Vary: Accept-Encoding</span></span></code></pre><button type="button" data-copy-code><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.75" y="8.75" width="11.5" height="11.5" rx="2.5"/><path d="M15.25 8.75V6.25a2.5 2.5 0 0 0-2.5-2.5h-6.5a2.5 2.5 0 0 0-2.5 2.5v6.5a2.5 2.5 0 0 0 2.5 2.5h2.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span data-copy-tip>Copy</span></button></div><p>Ici, le CDN garde séparément une copie gzip et une copie brotli. Attention à <code>Vary: Cookie</code> et <code>Vary: Authorization</code> : comme presque chaque requête est différente, le CDN ne peut presque rien mettre en cache. Ne mettez pas du tout les réponses personnalisées en cache dans un CDN ; marquez-les <code>private</code>.</p>
+<h2 id="forcer-la-mise-a-jour-du-cache">Forcer la mise à jour du cache</h2>
+<p>Quand un fichier en cache doit changer avant son expiration, vous avez trois options :</p>
+<ol>
+<li><strong>Changer l&#39;URL.</strong> Nouveau nom, nouvelle entrée de cache. C&#39;est la meilleure option, et la raison pour laquelle les outils de build ajoutent des hashs.</li>
+<li><strong>Purger le CDN.</strong> Cela marche pour le CDN, mais pas pour les copies déjà présentes dans les navigateurs.</li>
+<li><strong>Attendre.</strong> C&#39;est pourquoi les longues valeurs de <code>max-age</code> sont réservées aux fichiers versionnés.</li>
+</ol>
+<h2 id="les-erreurs-courantes">Les erreurs courantes</h2>
+<ul>
+<li><strong>Un long <code>max-age</code> sur le HTML.</strong> Après un déploiement, les utilisateurs gardent une ancienne page qui pointe vers d&#39;anciens assets.</li>
+<li><strong><code>no-cache</code> au lieu de <code>no-store</code>.</strong> Les données sensibles sont quand même stockées.</li>
+<li><strong>Mettre des pages personnalisées en cache dans un CDN.</strong> La page d&#39;un utilisateur est servie à un autre. Utilisez <code>private</code>.</li>
+<li><strong>Aucun validateur.</strong> Sans ETag ni Last-Modified, une copie périmée doit être retéléchargée en entier.</li>
+<li><strong>Des durées de cache courtes sur des assets hashés.</strong> Vous payez une revalidation pour des fichiers qui ne peuvent jamais changer.</li>
+</ul>
+<h2 id="les-regles-en-bref">Les règles en bref</h2>
+<ol>
+<li>Assets hashés : <code>max-age=31536000, immutable</code>.</li>
+<li>HTML : <code>no-cache</code>, avec un ETag.</li>
+<li>Données d&#39;API partagées : un <code>max-age</code> court avec <code>stale-while-revalidate</code>.</li>
+<li>Données privées : <code>private</code>, ou <code>no-store</code> quand elles sont sensibles.</li>
+<li>Envoyez un ETag, pour que les copies périmées puissent être revalidées avec un <code>304</code> peu coûteux.</li>
+</ol>
+`,headings:[{id:`les-deux-questions-que-se-pose-chaque-cache`,text:`Les deux questions que se pose chaque cache`},{id:`la-fraicheur-avec-cache-control`,text:`La fraîcheur avec Cache-Control`},{id:`la-revalidation-avec-etag-et-last-modified`,text:`La revalidation avec ETag et Last-Modified`},{id:`les-reglages-qui-marchent`,text:`Les réglages qui marchent`},{id:`les-cdn-et-l-en-tete-vary`,text:`Les CDN et l'en-tête Vary`},{id:`forcer-la-mise-a-jour-du-cache`,text:`Forcer la mise à jour du cache`},{id:`les-erreurs-courantes`,text:`Les erreurs courantes`},{id:`les-regles-en-bref`,text:`Les règles en bref`}],parents:[],related:[{title:`Les backlinks expliqués aux développeurs`,description:`Ce que sont les backlinks, pourquoi les moteurs de recherche s'y intéressent, ce que changent nofollow, sponsored et ugc, comment voir qui pointe vers votre site, et des moyens honnêtes d'obtenir des liens sans risquer de pénalité.`,date:`2026-12-22`,urlPath:`/fr/blog/web/backlinks-explained/`},{title:`Les codes de statut HTTP expliqués, de 200 à 504`,description:`Ce que signifient les codes de statut HTTP et quand utiliser chacun. Les cinq classes de 1xx à 5xx, les codes que vous croiserez tous les jours (200, 201, 204, 301, 302, 304, 400, 401, 403, 404, 429, 500, 502, 503, 504), comment les voir avec curl, et des conseils pour votre propre API.`,date:`2026-12-22`,urlPath:`/fr/blog/web/http-status-codes-explained/`},{title:`Les notifications push web expliquées, du principe au premier envoi`,description:`Comment une notification push web atteint un utilisateur dont l'onglet est fermé, du service worker, de la demande d'autorisation et de l'abonnement push aux clés VAPID, à l'envoi depuis un serveur Node.js, à la gestion des clics et au nettoyage des abonnements expirés.`,date:`2026-12-22`,urlPath:`/fr/blog/web/web-push-notifications-explained/`},{title:`Les WebSockets expliqués étape par étape`,description:`Ce que sont les WebSockets, comment fonctionnent le handshake d'upgrade HTTP et les frames, comment ils se comparent au polling, au long polling et aux Server-Sent Events, et comment les utiliser dans le navigateur et avec Node.js sans les erreurs habituelles.`,date:`2026-12-22`,urlPath:`/fr/blog/web/websockets-explained/`}],relatedPages:[]},learningPaths:[{slug:`system-design`,name:`la conception de systèmes`,href:`/blog/web/http-caching-explained/`,stepNumber:11,stepCount:22,stageNumber:3,stageTitle:`Les briques de base`,previous:{href:`/fr/learning-paths/system-design/load-balancers-explained/`,title:`Le load balancer expliqué`},next:{href:`/fr/learning-paths/system-design/caching-without-stale-data/`,title:`Ajouter un cache sans servir de données périmées`}},{slug:`aws-developer-associate`,name:`AWS Developer Associate`,href:`/blog/web/http-caching-explained/`,stepNumber:43,stepCount:48,stageNumber:8,stageTitle:`Dépannage et optimisation`,previous:{href:`/fr/learning-paths/aws-developer-associate/tuning-aws-lambda/`,title:`Tuning AWS Lambda: Memory, Concurrency and Cold Starts`},next:{href:`/fr/learning-paths/aws-developer-associate/aws-troubleshooting-and-optimization-quiz/`,title:`AWS Troubleshooting and Optimization Quiz (DVA-C03)`}}]})})}));
