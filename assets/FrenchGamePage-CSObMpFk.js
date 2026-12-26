@@ -1,1 +1,0 @@
-import{n as e}from"./cn-D8DQR1tP.js";import{n as t}from"./GamePageLayout-CQsX3A7T.js";import{t as n}from"./addPageText-DXwdUVE_.js";import{t as r}from"./frenchGamePages-BfA0Mt28.js";import{t as i}from"./frenchGameText-DPy2SklS.js";var a=e();n(`fr`,i);function o({children:e}){return(0,a.jsx)(t,{value:r,children:e})}export{o as t};
