@@ -1,0 +1,53 @@
+import{A as e,t}from"./LoaderHider-oS6sucaj.js";import{n,r}from"./cn-D8DQR1tP.js";import{t as i}from"./BlogArticlePage-CFaUGnM5.js";var a=r(),o=e(),s=n();(0,o.createRoot)(document.getElementById(`root`)).render((0,s.jsx)(a.StrictMode,{children:(0,s.jsx)(t,{children:(0,s.jsx)(i,{article:{title:`LeetCode 242\xA0: Valid Anagram, expliqué`,description:`Savoir si deux mots utilisent exactement les mêmes lettres. Comparez le tri et le comptage des lettres, en Python, et voyez lequel choisir et pourquoi.`,date:`2026-12-18`,urlPath:`/fr/blog/leetcode/valid-anagram/`,html:`<p>Deux mots sont des anagrammes quand l&#39;un est l&#39;autre avec ses lettres dans un autre ordre. Avec deux chaînes en minuscules, dites si ce sont des anagrammes.</p>
+<p><code>&quot;listen&quot;</code> et <code>&quot;silent&quot;</code> en sont. <code>&quot;apple&quot;</code> et <code>&quot;pale&quot;</code> n&#39;en sont pas : ils n&#39;ont même pas la même longueur.</p>
+<h2 id="le-tri">Le tri</h2>
+<p>Triez les lettres des deux chaînes et comparez : des anagrammes donnent les mêmes lettres triées.</p>
+<div data-code-panel><pre class="shiki shiki-themes github-light-default github-dark-default code-block" tabindex="0"><code><span class="line"><span style="color:#CF222E;--shiki-dark:#FF7B72">def</span><span style="color:#8250DF;--shiki-dark:#D2A8FF"> is_anagram_sorted</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">(first, second):</span></span>
+<span class="line"><span style="color:#CF222E;--shiki-dark:#FF7B72">    return</span><span style="color:#0550AE;--shiki-dark:#79C0FF"> sorted</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">(first) </span><span style="color:#CF222E;--shiki-dark:#FF7B72">==</span><span style="color:#0550AE;--shiki-dark:#79C0FF"> sorted</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">(second)</span></span></code></pre><button type="button" data-copy-code><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.75" y="8.75" width="11.5" height="11.5" rx="2.5"/><path d="M15.25 8.75V6.25a2.5 2.5 0 0 0-2.5-2.5h-6.5a2.5 2.5 0 0 0-2.5 2.5v6.5a2.5 2.5 0 0 0 2.5 2.5h2.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span data-copy-tip>Copy</span></button></div><p>Court et clair, mais le tri prend un temps en O(n log n).</p>
+<h2 id="l-idee-cle">L&#39;idée clé</h2>
+<p>Deux mots sont des anagrammes quand chaque lettre apparaît le même nombre de fois dans les deux. Comptez les lettres du premier mot, puis retirez celles du second : chaque compteur doit revenir à zéro.</p>
+<h2 id="la-solution">La solution</h2>
+<div data-code-panel><pre class="shiki shiki-themes github-light-default github-dark-default code-block" tabindex="0"><code><span class="line"><span style="color:#CF222E;--shiki-dark:#FF7B72">def</span><span style="color:#8250DF;--shiki-dark:#D2A8FF"> is_anagram</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">(first, second):</span></span>
+<span class="line"><span style="color:#CF222E;--shiki-dark:#FF7B72">    if</span><span style="color:#0550AE;--shiki-dark:#79C0FF"> len</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">(first) </span><span style="color:#CF222E;--shiki-dark:#FF7B72">!=</span><span style="color:#0550AE;--shiki-dark:#79C0FF"> len</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">(second):</span></span>
+<span class="line"><span style="color:#CF222E;--shiki-dark:#FF7B72">        return</span><span style="color:#0550AE;--shiki-dark:#79C0FF"> False</span></span>
+<span class="line"><span style="color:#1F2328;--shiki-dark:#E6EDF3">    counts </span><span style="color:#CF222E;--shiki-dark:#FF7B72">=</span><span style="color:#1F2328;--shiki-dark:#E6EDF3"> {}</span></span>
+<span class="line"><span style="color:#CF222E;--shiki-dark:#FF7B72">    for</span><span style="color:#1F2328;--shiki-dark:#E6EDF3"> letter </span><span style="color:#CF222E;--shiki-dark:#FF7B72">in</span><span style="color:#1F2328;--shiki-dark:#E6EDF3"> first:</span></span>
+<span class="line"><span style="color:#1F2328;--shiki-dark:#E6EDF3">        counts[letter] </span><span style="color:#CF222E;--shiki-dark:#FF7B72">=</span><span style="color:#1F2328;--shiki-dark:#E6EDF3"> counts.get(letter, </span><span style="color:#0550AE;--shiki-dark:#79C0FF">0</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">) </span><span style="color:#CF222E;--shiki-dark:#FF7B72">+</span><span style="color:#0550AE;--shiki-dark:#79C0FF"> 1</span></span>
+<span class="line"><span style="color:#CF222E;--shiki-dark:#FF7B72">    for</span><span style="color:#1F2328;--shiki-dark:#E6EDF3"> letter </span><span style="color:#CF222E;--shiki-dark:#FF7B72">in</span><span style="color:#1F2328;--shiki-dark:#E6EDF3"> second:</span></span>
+<span class="line"><span style="color:#CF222E;--shiki-dark:#FF7B72">        if</span><span style="color:#1F2328;--shiki-dark:#E6EDF3"> counts.get(letter, </span><span style="color:#0550AE;--shiki-dark:#79C0FF">0</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">) </span><span style="color:#CF222E;--shiki-dark:#FF7B72">==</span><span style="color:#0550AE;--shiki-dark:#79C0FF"> 0</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">:</span></span>
+<span class="line"><span style="color:#CF222E;--shiki-dark:#FF7B72">            return</span><span style="color:#0550AE;--shiki-dark:#79C0FF"> False</span></span>
+<span class="line"><span style="color:#1F2328;--shiki-dark:#E6EDF3">        counts[letter] </span><span style="color:#CF222E;--shiki-dark:#FF7B72">-=</span><span style="color:#0550AE;--shiki-dark:#79C0FF"> 1</span></span>
+<span class="line"><span style="color:#CF222E;--shiki-dark:#FF7B72">    return</span><span style="color:#0550AE;--shiki-dark:#79C0FF"> True</span></span></code></pre><button type="button" data-copy-code><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.75" y="8.75" width="11.5" height="11.5" rx="2.5"/><path d="M15.25 8.75V6.25a2.5 2.5 0 0 0-2.5-2.5h-6.5a2.5 2.5 0 0 0-2.5 2.5v6.5a2.5 2.5 0 0 0 2.5 2.5h2.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span data-copy-tip>Copy</span></button></div><p>En Python, <code>collections.Counter(first) == Counter(second)</code> fait la même chose en une ligne, et passe très bien en entretien du moment que vous savez l&#39;expliquer.</p>
+<h2 id="pas-a-pas">Pas à pas</h2>
+<p>Avec <code>&quot;listen&quot;</code> et <code>&quot;silent&quot;</code>, les compteurs après le premier mot sont <code>l: 1, i: 1, s: 1, t: 1, e: 1, n: 1</code>. Chaque lettre de <code>&quot;silent&quot;</code> en retire une, et aucune ne manque jamais. Comme les longueurs sont égales, il ne peut rien rester : ce sont des anagrammes.</p>
+<h2 id="complexite">Complexité</h2>
+<div data-table-scroll><table>
+<thead>
+<tr>
+<th>Solution</th>
+<th>Temps</th>
+<th>Espace en plus</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Tri</td>
+<td>O(n log n)</td>
+<td>O(n), pour les copies triées</td>
+</tr>
+<tr>
+<td>Comptage</td>
+<td>O(n)</td>
+<td>O(k), pour k caractères différents</td>
+</tr>
+</tbody></table>
+</div>
+<p>Avec seulement les lettres minuscules de l&#39;alphabet anglais, k vaut au plus 26 : le comptage utilise donc un espace constant.</p>
+<h2 id="erreurs-frequentes">Erreurs fréquentes</h2>
+<ul>
+<li><strong>Oublier de comparer les longueurs.</strong> Sans cette vérification, <code>&quot;aab&quot;</code> et <code>&quot;ab&quot;</code> passeraient la boucle de soustraction.</li>
+<li><strong>Comparer des ensembles de lettres.</strong> <code>set(&quot;aab&quot;) == set(&quot;abb&quot;)</code> est vrai, mais les compteurs diffèrent.</li>
+<li><strong>L&#39;Unicode.</strong> Avec des accents ou des emoji, un caractère visible peut être fait de plusieurs points de code : normalisez d&#39;abord les chaînes, si l&#39;entrée en contient.</li>
+</ul>
+<h2 id="a-propos-de-ce-probleme">À propos de ce problème</h2>
+<p>Il s&#39;agit du <a href="https://leetcode.com/problems/valid-anagram/">problème LeetCode 242, Valid Anagram</a>, décrit ici avec nos propres mots, nos propres exemples et notre propre code. Lisez l&#39;énoncé original et soumettez votre solution là-bas. LeetCode est une marque de LeetCode LLC ; Learn Time n&#39;est ni affilié à LeetCode ni approuvé par LeetCode.</p>
+`,headings:[{id:`le-tri`,text:`Le tri`},{id:`l-idee-cle`,text:`L'idée clé`},{id:`la-solution`,text:`La solution`},{id:`pas-a-pas`,text:`Pas à pas`},{id:`complexite`,text:`Complexité`},{id:`erreurs-frequentes`,text:`Erreurs fréquentes`},{id:`a-propos-de-ce-probleme`,text:`À propos de ce problème`}],parents:[],related:[{title:`LeetCode 3\xA0: Longest Substring Without Repeating Characters, expliqué`,description:`Trouver la plus longue suite de caractères sans répétition. Découvrez la technique de la fenêtre glissante avec une table de hachage, en Python, avec une trace pas à pas.`,date:`2026-12-18`,urlPath:`/fr/blog/leetcode/longest-substring-without-repeating-characters/`},{title:`LeetCode 49\xA0: Group Anagrams, expliqué`,description:`Mettre dans le même groupe les mots qui utilisent les mêmes lettres. Découvrez l'idée d'une clé canonique dans une table de hachage, avec les lettres triées ou le compte des lettres, en Python.`,date:`2026-12-18`,urlPath:`/fr/blog/leetcode/group-anagrams/`},{title:`LeetCode 53\xA0: Maximum Subarray, expliqué`,description:`Trouver le bloc de nombres consécutifs dont la somme est la plus grande. Découvrez l'algorithme de Kadane, pourquoi il marche, et une solution Python en un seul passage.`,date:`2026-12-18`,urlPath:`/fr/blog/leetcode/maximum-subarray/`},{title:`LeetCode 70\xA0: Climbing Stairs, expliqué`,description:`Compter les façons de monter n marches, une ou deux à la fois. Voyez pourquoi la réponse suit la suite de Fibonacci, et passez d'une récursion lente à une boucle en espace O(1) en Python.`,date:`2026-12-18`,urlPath:`/fr/blog/leetcode/climbing-stairs/`}],relatedPages:[]}})})}));
