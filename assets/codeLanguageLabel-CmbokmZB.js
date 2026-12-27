@@ -1,0 +1,1 @@
+import{t as e}from"./translateTemplate-T0JIC3gR.js";function t(){return e(`Language{context}`,{context:``})}export{t};
