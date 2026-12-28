@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://learntime.net/blog/aws/amazon-bedrock-for-developers/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/aws/amazon-cloudwatch-for-developers/</loc>
@@ -105,8 +105,16 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://learntime.net/blog/aws/aws-ai-services-cheat-sheet/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
     <loc>https://learntime.net/blog/aws/aws-caching-and-relational-databases/</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/aws-cicd-cheat-sheet/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/aws/aws-cicd-codepipeline-codebuild-codedeploy/</loc>
@@ -121,8 +129,20 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
+    <loc>https://learntime.net/blog/aws/aws-containers-sam-cheat-sheet/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/aws-data-stores-cheat-sheet/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
     <loc>https://learntime.net/blog/aws/aws-deployment-strategies/</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/aws-developer-associate-cheat-sheet/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/aws/aws-developer-associate-study-guide/</loc>
@@ -133,11 +153,27 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://learntime.net/blog/aws/aws-iam-and-sdk-cheat-sheet/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
     <loc>https://learntime.net/blog/aws/aws-iam-explained/</loc>
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
+    <loc>https://learntime.net/blog/aws/aws-lambda-api-gateway-cheat-sheet/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
     <loc>https://learntime.net/blog/aws/aws-lambda-explained/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/aws-messaging-cheat-sheet/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/aws-networking-compute-cheat-sheet/</loc>
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
@@ -153,8 +189,16 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
+    <loc>https://learntime.net/blog/aws/aws-security-cheat-sheet/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
     <loc>https://learntime.net/blog/aws/aws-step-functions-explained/</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/blog/aws/aws-troubleshooting-cheat-sheet/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/aws/aws-x-ray-tracing/</loc>
@@ -182,7 +226,7 @@
   </url>
   <url>
     <loc>https://learntime.net/blog/aws/sqs-sns-eventbridge/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/blog/aws/testing-applications-on-aws/</loc>
@@ -1718,39 +1762,39 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/aws-developer-associate/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/docker/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/java/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/javascript/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/python/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/react/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/sql/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/system-design/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/memes/</loc>
@@ -2706,39 +2750,39 @@
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/aws-developer-associate/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/docker/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/java/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/javascript/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/python/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/react/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/sql/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/system-design/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/</loc>
