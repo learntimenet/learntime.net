@@ -1921,6 +1921,10 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
+    <loc>https://learntime.net/fr/interview/sql/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://learntime.net/fr/interview/system-design/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
@@ -2086,7 +2090,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/playgrounds/sql/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/playgrounds/typescript/</loc>
@@ -2977,6 +2981,10 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
+    <loc>https://learntime.net/interview/sql/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://learntime.net/interview/system-design/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
@@ -3142,7 +3150,7 @@
   </url>
   <url>
     <loc>https://learntime.net/playgrounds/sql/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/playgrounds/typescript/</loc>
