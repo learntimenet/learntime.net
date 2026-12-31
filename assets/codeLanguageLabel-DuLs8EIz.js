@@ -1,1 +1,0 @@
-import{O as e}from"./LoaderHider-DJ_UegGN.js";function t(){return e(`Language{context}`,{context:``})}export{t};
