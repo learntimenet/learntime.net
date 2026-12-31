@@ -782,7 +782,7 @@
   </url>
   <url>
     <loc>https://learntime.net/daily/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/exams/</loc>
@@ -1614,7 +1614,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/daily/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/exams/</loc>
@@ -2090,7 +2090,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/products/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/products/bulk-files-creator-extension/</loc>
@@ -2118,7 +2118,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/products/developer-quiz-book-ebook/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/products/interview-playbook-ebook/</loc>
@@ -2162,7 +2162,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/quiz/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/quiz/angular/</loc>
@@ -2211,6 +2211,10 @@
   <url>
     <loc>https://learntime.net/fr/quiz/aws/</loc>
     <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/fr/quiz/c/</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/quiz/cpp/</loc>
@@ -3130,7 +3134,7 @@
   </url>
   <url>
     <loc>https://learntime.net/products/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/bulk-files-creator-extension/</loc>
@@ -3158,7 +3162,7 @@
   </url>
   <url>
     <loc>https://learntime.net/products/developer-quiz-book-ebook/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/interview-playbook-ebook/</loc>
@@ -3202,7 +3206,7 @@
   </url>
   <url>
     <loc>https://learntime.net/quiz/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/angular/</loc>
@@ -3251,6 +3255,10 @@
   <url>
     <loc>https://learntime.net/quiz/aws/</loc>
     <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/quiz/c/</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/cpp/</loc>
