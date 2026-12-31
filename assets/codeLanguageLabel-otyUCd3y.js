@@ -1,1 +1,0 @@
-import{O as e}from"./LoaderHider-B0HV-NL0.js";function t(){return e(`Language{context}`,{context:``})}export{t};
