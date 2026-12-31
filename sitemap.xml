@@ -2322,7 +2322,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/tools/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/tools/age-calculator/</loc>
@@ -2459,6 +2459,10 @@
   <url>
     <loc>https://learntime.net/fr/tools/html-entity-encoder/</loc>
     <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/fr/tools/html-formatter/</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/tools/html-viewer/</loc>
@@ -3366,7 +3370,7 @@
   </url>
   <url>
     <loc>https://learntime.net/tools/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/tools/age-calculator/</loc>
@@ -3503,6 +3507,10 @@
   <url>
     <loc>https://learntime.net/tools/html-entity-encoder/</loc>
     <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/tools/html-formatter/</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/tools/html-viewer/</loc>
