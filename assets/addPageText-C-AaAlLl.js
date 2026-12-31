@@ -1,1 +1,0 @@
-import{i as e}from"./translateTemplate-T0JIC3gR.js";function t(t,n){e[t]={...e[t],...n}}export{t};
