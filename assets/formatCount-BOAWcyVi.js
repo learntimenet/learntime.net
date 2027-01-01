@@ -1,1 +1,0 @@
-import{n as e}from"./translate-D0969je_.js";function t(t){return t.toLocaleString(e())}export{t};

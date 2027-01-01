@@ -1,0 +1,1 @@
+var e={a4:{width:595.28,height:841.89},letter:{width:612,height:792}};function t(e,t,n){if(n<0||n>=e.length||t===n)return e;let r=[...e],[i]=r.splice(t,1);return r.splice(n,0,i),r}export{e as n,t};
