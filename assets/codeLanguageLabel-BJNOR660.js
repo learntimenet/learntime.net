@@ -1,0 +1,1 @@
+import{O as e}from"./LoaderHider-BczCAS_E.js";function t(){return e(`Language{context}`,{context:``})}export{t};
