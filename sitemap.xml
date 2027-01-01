@@ -2141,6 +2141,10 @@
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
+    <loc>https://learntime.net/fr/playgrounds/php/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://learntime.net/fr/playgrounds/python/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
@@ -3278,7 +3282,7 @@
   </url>
   <url>
     <loc>https://learntime.net/playgrounds/javascript/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/playgrounds/kubernetes/</loc>
@@ -3290,6 +3294,10 @@
   </url>
   <url>
     <loc>https://learntime.net/playgrounds/numpy/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/playgrounds/php/</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
@@ -3718,7 +3726,7 @@
   </url>
   <url>
     <loc>https://learntime.net/tools/html-viewer/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/tools/http-status-codes/</loc>
