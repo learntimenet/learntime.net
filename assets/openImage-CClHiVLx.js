@@ -1,0 +1,1 @@
+async function e(e){let t=URL.createObjectURL(e);try{let n=new Image;if(n.src=t,await n.decode(),!n.naturalWidth||!n.naturalHeight)throw Error(`The image has no size`);return{element:n,name:e.name}}finally{URL.revokeObjectURL(t)}}export{e as t};
