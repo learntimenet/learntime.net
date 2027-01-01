@@ -1,0 +1,1 @@
+import{O as e}from"./LoaderHider-DzK_U9Rx.js";function t(){return e(`Language{context}`,{context:``})}export{t};

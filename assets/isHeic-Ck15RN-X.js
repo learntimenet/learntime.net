@@ -1,0 +1,1 @@
+function e(e){return/image\/hei[cf]/i.test(e.type)||/\.hei[cf]$/i.test(e.name)}export{e as t};

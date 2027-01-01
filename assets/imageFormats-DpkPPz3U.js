@@ -1,0 +1,1 @@
+var e=[{value:`same`,label:`Same`,ariaLabel:`Keep each image's format`},{value:`image/jpeg`,label:`JPEG`,ariaLabel:`JPEG`},{value:`image/webp`,label:`WebP`,ariaLabel:`WebP`},{value:`image/png`,label:`PNG`,ariaLabel:`PNG`}];export{e as t};

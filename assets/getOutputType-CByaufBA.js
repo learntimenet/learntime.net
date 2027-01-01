@@ -1,0 +1,1 @@
+var e={"image/jpeg":`jpg`,"image/webp":`webp`,"image/png":`png`};function t(t,n){return`${t.replace(/\.[^./]+$/,``)||`image`}.${e[n]??`png`}`}var n=[`image/jpeg`,`image/webp`,`image/png`];function r(e,t){return t===`same`?n.includes(e)?e:`image/png`:t}export{t as n,r as t};
