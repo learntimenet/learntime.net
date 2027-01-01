@@ -1,0 +1,1 @@
+var e={'"{part}" isn\'t a page or a range, like 2 or 4-6.':`«\xA0{part}\xA0» n'est ni une page ni une plage, comme 2 ou 4-6.`,'"{part}" is outside the document: it has {pages}.':`«\xA0{part}\xA0» sort du document\xA0: il a {pages}.`,'"{part}" goes backwards: write the smaller page first.':`«\xA0{part}\xA0» est à l'envers\xA0: écrivez d'abord la plus petite page.`};export{e as t};
