@@ -1,0 +1,1 @@
+import{O as e}from"./LoaderHider-BZd0pg-V.js";function t(){return e(`Language{context}`,{context:``})}export{t};
