@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-By8HlURe.js";import{t}from"./addPageText-CDWkmgze.js";import{t as n}from"./MemePage-CzlJ_5NO.js";import{t as r}from"./frenchMemesText-qUfjqLbx.js";var i=e();t(`fr`,r);function a(e){return(0,i.jsx)(n,{...e})}export{a as t};
