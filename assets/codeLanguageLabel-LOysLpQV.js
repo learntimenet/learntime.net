@@ -1,0 +1,1 @@
+import{O as e}from"./LoaderHider-h-aMd2nE.js";function t(){return e(`Language{context}`,{context:``})}export{t};
