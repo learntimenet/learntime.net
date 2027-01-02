@@ -1,0 +1,1 @@
+import{n as e}from"./translate-Bijh8J8K.js";function t(t){return t.toLocaleString(e())}export{t};

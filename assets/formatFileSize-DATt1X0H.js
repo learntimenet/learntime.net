@@ -1,0 +1,1 @@
+import{n as e,t}from"./translate-Bijh8J8K.js";var n=[`bytes`,`KB`,`MB`,`GB`];function r(r){let i=r,a=0;for(;i>=1024&&a<n.length-1;)i/=1024,a++;return`${i.toLocaleString(e(),{maximumFractionDigits:1,useGrouping:!1})} ${t(i===1&&a===0?`byte`:n[a])}`}export{r as t};

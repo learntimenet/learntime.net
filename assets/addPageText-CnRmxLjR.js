@@ -1,0 +1,1 @@
+import{r as e}from"./translate-Bijh8J8K.js";function t(t,n){e[t]={...e[t],...n}}export{t};

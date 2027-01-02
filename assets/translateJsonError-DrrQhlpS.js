@@ -1,1 +1,0 @@
-import{O as e}from"./LoaderHider-BeSmDfr_.js";import{n as t,t as n}from"./translate-CRiSrpZg.js";function r(r){if(t()===`en`)return r;let i=/^Unexpected token '(.+?)'/su.exec(r)?.[1];if(i)return e(`Unexpected token '{token}'`,{token:i});let a=r.replace(/(?: in JSON)? at position \d+.*$/su,``),o=n(a);return o===a?r:o}export{r as t};
