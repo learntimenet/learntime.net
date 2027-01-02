@@ -1,0 +1,1 @@
+import{O as e}from"./LoaderHider-BTANuO5-.js";import{n as t,t as n}from"./translate-DezkC1Bh.js";function r(r){return r<1024?e(`{size} B`,{size:r}):r<1024*1024?`${Math.round(r/1024)} ${n(`KB`)}`:`${(r/1024/1024).toLocaleString(t(),{minimumFractionDigits:1,maximumFractionDigits:1,useGrouping:!1})} ${n(`MB`)}`}export{r as t};

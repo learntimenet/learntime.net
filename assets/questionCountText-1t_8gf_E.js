@@ -1,0 +1,1 @@
+import{O as e}from"./LoaderHider-BTANuO5-.js";import{t}from"./translate-DezkC1Bh.js";function n(n){return n===1?t(`1 question`):e(`{count} questions`,{count:n})}export{n as t};
