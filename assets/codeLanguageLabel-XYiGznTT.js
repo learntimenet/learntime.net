@@ -1,0 +1,1 @@
+import{O as e}from"./LoaderHider-BLLmzri8.js";function t(){return e(`Language{context}`,{context:``})}export{t};

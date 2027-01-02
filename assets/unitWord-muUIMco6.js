@@ -1,0 +1,1 @@
+import{n as e,t}from"./translate-CRiSrpZg.js";function n(n,r){return t(new Intl.PluralRules(e()).select(n)===`one`?r:`${r}s`)}export{n as t};

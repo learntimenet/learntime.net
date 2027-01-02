@@ -1,1 +1,0 @@
-import{r as e}from"./translate-DezkC1Bh.js";function t(t,n){e[t]={...e[t],...n}}export{t};

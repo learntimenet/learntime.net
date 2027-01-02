@@ -1,0 +1,1 @@
+import{n as e}from"./translate-CRiSrpZg.js";function t(t){return t.toLocaleString(e())}export{t};

@@ -1,1 +1,0 @@
-import{compressPdf as e}from"./compressPdf-BrWGU4ev.js";var t=[{dpi:200,quality:.8},{dpi:150,quality:.65},{dpi:120,quality:.55},{dpi:96,quality:.45},{dpi:72,quality:.35},{dpi:50,quality:.25}];async function n(n,r,i={}){let a;for(let o of t){let t=await e(n,o,i);if((!a||t.bytes.length<a.bytes.length)&&(a=t),a.bytes.length<=r||!t.images)break}return a}export{n as compressToSize};
