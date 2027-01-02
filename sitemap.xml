@@ -2446,7 +2446,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/tools/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/tools/age-calculator/</loc>
@@ -2519,6 +2519,10 @@
   <url>
     <loc>https://learntime.net/fr/tools/color-palette-generator/</loc>
     <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/fr/tools/compress-pdf/</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/tools/cron-explainer/</loc>
@@ -2686,7 +2690,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/tools/pdf-to-jpg/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/tools/percentage-calculator/</loc>
@@ -3626,7 +3630,7 @@
   </url>
   <url>
     <loc>https://learntime.net/tools/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/tools/age-calculator/</loc>
@@ -3699,6 +3703,10 @@
   <url>
     <loc>https://learntime.net/tools/color-palette-generator/</loc>
     <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/tools/compress-pdf/</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/tools/cron-explainer/</loc>
@@ -3866,7 +3874,7 @@
   </url>
   <url>
     <loc>https://learntime.net/tools/pdf-to-jpg/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/tools/percentage-calculator/</loc>
