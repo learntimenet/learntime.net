@@ -1,1 +1,0 @@
-import{O as e}from"./LoaderHider-CAFZ8yDv.js";function t(){return e(`Language{context}`,{context:``})}export{t};
