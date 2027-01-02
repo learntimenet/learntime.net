@@ -2126,7 +2126,11 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/playgrounds/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/fr/playgrounds/c/</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/playgrounds/css-layout/</loc>
@@ -2434,7 +2438,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/sitemap/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/tools/</loc>
@@ -3298,7 +3302,11 @@
   </url>
   <url>
     <loc>https://learntime.net/playgrounds/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/playgrounds/c/</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/playgrounds/css-layout/</loc>
@@ -3606,7 +3614,7 @@
   </url>
   <url>
     <loc>https://learntime.net/sitemap/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/tools/</loc>
