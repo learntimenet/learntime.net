@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-CFwixLRt.js";import{t}from"./VisualizerPageContent-DMg1Ax-2.js";import{t as n}from"./visualizers-nO91opQl.js";var r=e();function i({slug:e,...i}){let a=n.find(t=>t.slug===e);if(!a)throw Error(`No visualizer "${e}"`);return(0,r.jsx)(t,{visualizer:a,...i})}export{i as t};
