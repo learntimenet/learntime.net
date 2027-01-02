@@ -782,7 +782,7 @@
   </url>
   <url>
     <loc>https://learntime.net/daily/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/exams/</loc>
@@ -1622,7 +1622,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/daily/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/exams/</loc>
@@ -1974,67 +1974,67 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/ai-engineering/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/aws-developer-associate/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/backend/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/data-analyst/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/data-structures-and-algorithms/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/devops/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/docker/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/frontend/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/full-stack/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/java/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/javascript/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/python/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/react/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/sql/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/learning-paths/system-design/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/memes/</loc>
@@ -2178,7 +2178,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/products/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/products/bulk-files-creator-extension/</loc>
@@ -2206,7 +2206,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/products/developer-quiz-book-ebook/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/products/interview-playbook-ebook/</loc>
@@ -2250,7 +2250,7 @@
   </url>
   <url>
     <loc>https://learntime.net/fr/quiz/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/quiz/angular/</loc>
@@ -2323,6 +2323,10 @@
   <url>
     <loc>https://learntime.net/fr/quiz/cyber-security/</loc>
     <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/fr/quiz/data-structures-and-algorithms/</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/fr/quiz/docker/</loc>
@@ -3138,67 +3142,67 @@
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/ai-engineering/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/aws-developer-associate/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/backend/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/data-analyst/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/data-structures-and-algorithms/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/devops/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/docker/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/frontend/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/full-stack/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/java/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/javascript/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/python/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/react/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/sql/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/learning-paths/system-design/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/memes/</loc>
@@ -3342,7 +3346,7 @@
   </url>
   <url>
     <loc>https://learntime.net/products/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/bulk-files-creator-extension/</loc>
@@ -3370,7 +3374,7 @@
   </url>
   <url>
     <loc>https://learntime.net/products/developer-quiz-book-ebook/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/products/interview-playbook-ebook/</loc>
@@ -3414,7 +3418,7 @@
   </url>
   <url>
     <loc>https://learntime.net/quiz/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/angular/</loc>
@@ -3487,6 +3491,10 @@
   <url>
     <loc>https://learntime.net/quiz/cyber-security/</loc>
     <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://learntime.net/quiz/data-structures-and-algorithms/</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://learntime.net/quiz/docker/</loc>
